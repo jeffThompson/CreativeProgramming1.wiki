@@ -14,6 +14,8 @@ Why do you want to make this project? Why is it exciting to you? Again, be speci
 ## INSPIRATION IMAGES  
 Find three or more images that inspire your project, and include them here. These can be artworks we looked at in class, other things you've found, historical images, even non-art things that you just think are visually or conceptually relevant to your project. Be sure to include a short description of each, and if possible, how it relates to your project.
 
+You can also link to videos and interactive projects, include a screenshot here so we can quickly see it.
+
 ![](https://userexperience.gr/wp-content/uploads/2014/12/tv-test-screen-clip-art.jpg)
 
 A calibration screen for film production.
