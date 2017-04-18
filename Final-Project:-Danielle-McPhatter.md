@@ -11,7 +11,6 @@ This project will inspire new possibilities for an interdisciplinary collaborati
 
 ## INSPIRATION IMAGES  
 ![](https://drive.google.com/file/d/0B7xmWCPbMB1dWXZ0eWI3dXY1cnc/view?usp=sharing)
-
 Iterations of Diana Lange’s _Recursion Flower_
 
 ![](https://drive.google.com/file/d/0B7xmWCPbMB1dalYwYXJxdTlTNDg/view?usp=sharing)
