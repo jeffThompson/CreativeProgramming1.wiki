@@ -10,10 +10,10 @@ The sketches for this project will be written and output in Processing. For this
 This project will inspire new possibilities for an interdisciplinary collaboration with an ongoing musical project I periodically revisit entitled Floriography. Floriography explores the symbolism of a variety of flowers and plants through a narrative construction of their qualities and attributes via classical music. The compositions mimic the spiritual properties of organic life by incorporating a tone derived from folk tales about the plant from different cultures and depicts the physical appearance of the plant through looping structures that mimic fractals and branches and chordal harmonies that evoke very visual imaginations of environments.
 
 ## INSPIRATION IMAGES  
-![](https://drive.google.com/a/stevens.edu/file/d/0B7xmWCPbMB1dWXZ0eWI3dXY1cnc/view?usp=sharing)
+![](https://drive.google.com/file/d/0B7xmWCPbMB1dWXZ0eWI3dXY1cnc/view?usp=sharing)
 
 Iterations of Diana Lange’s _Recursion Flower_
 
-![](https://drive.google.com/a/stevens.edu/file/d/0B7xmWCPbMB1dalYwYXJxdTlTNDg/view?usp=sharing)
+![](https://drive.google.com/file/d/0B7xmWCPbMB1dalYwYXJxdTlTNDg/view?usp=sharing)
 
 Unity Asset - TerrainComposer 2
