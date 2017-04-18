@@ -11,8 +11,13 @@ This project will inspire new possibilities for an interdisciplinary collaborati
 
 ## INSPIRATION IMAGES  
 ![](http://www.diana-lange.de/portfolio/generative/nature_of_code/img/ast_07.jpg)
+![](http://www.diana-lange.de/portfolio/generative/nature_of_code/img/ast_09.jpg)
 Iterations of Diana Lange’s _Recursion Flower_
 
-![](https://drive.google.com/file/d/0B7xmWCPbMB1dalYwYXJxdTlTNDg/view?usp=sharing)
-
+![](http://www.terraincomposer.com/wp-content/uploads/2016/03/TerrainComposer2_test2.jpg)
 Unity Asset - TerrainComposer 2
+
+![](http://www.ediblewildfood.com/images/queen-annes-lace-pictures/queen-annes-lace-flower.jpg)
+Queen Anne's Lace
+
+![](http://earthjustice.org/sites/default/files/styles/image_800x600/public/tongass-aerial-regrowth_shutterstock-800.jpg?itok=48Yw4aPm)
