@@ -33,17 +33,25 @@ I love this idea, because I love working with color combinations and the power o
 
 ## INSPIRATION IMAGES
 
-![Beautiful donuts](http://www.lovethispic.com/uploaded_images/33564-Donuts-.jpg)
+![Beautiful donuts](http://wallpaper-gallery.net/images/donut-wallpaper/donut-wallpaper-24.jpg)
+
 A lot of different colors of dough, colors of frosting and different forms and colors of decorations.
 
+![More beautiful donuts](https://az616578.vo.msecnd.net/files/responsive/cover/main/desktop/2016/04/02/6359520240470010731989816358_flavors.jpg)
 
 More different possibilities of color and frosting and decorations/toppings.
 
-
-
+![color art](http://english-spanishtranslator.com/wp-content/uploads/2016/12/968d9bc8aa2a217712141ba0085ae8c3.jpg)
+![color art](https://s-media-cache-ak0.pinimg.com/originals/71/16/47/71164761e4d709f1c61046f936924e08.gif)
+![Color art](https://images.fineartamerica.com/images-medium-large-5/infinite-color-abstract-art-by-sharon-cummings-sharon-cummings.jpg)
 
 Inspiration for crazy beautiful color combinations and forms
 
 
+![donut icon](https://d13yacurqjgara.cloudfront.net/users/302495/screenshots/2205159/donut_copy_4.png)
+![donut icon](https://image.shutterstock.com/z/stock-vector-donut-icon-set-281752673.jpg)
+![donut icon](https://thumbs.dreamstime.com/z/set-donut-icons-different-toppings-assorted-doughnut-36190708.jpg)
+![donut icon](https://image.shutterstock.com/z/stock-vector-delicious-donut-icon-set-sweet-dessert-modern-hipster-flat-design-vector-illustration-345414569.jpg)
+![donut icon](https://d13yacurqjgara.cloudfront.net/users/309575/screenshots/2024615/donut_1x.png)
 
-Donus in the form of icons research, different possibilities of showing a simplistic donut concept
+Donuts in the form of icons research, different possibilities of showing a simplistic donut concept
