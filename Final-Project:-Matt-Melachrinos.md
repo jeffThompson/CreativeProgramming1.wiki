@@ -3,7 +3,7 @@ Rap lyrics are incredible works of poetry. Rap often gets a bad, erm, rap becaus
 ## DETAILED DESCRIPTION  
 There are three main things that go into the words of a hip-hop song: timing, rhyming, and the lyrics themselves. 
 
-###Timing
+*Timing*
 
 
 A more detailed description of your project goes here. Try to paint a mental picture of your piece for us. Should be 1-3 paragraphs long.
