@@ -1,0 +1,19 @@
+_Nature Study_ will be a portfolio of three to five Processing sketches that assess the parallels between the growth and variety of natural organisms and environments, and logic of looping architectures in code. The output will visually evaluate the relation between the logic of iteration in written code with sketches of objects or scenes that mimic the variance and freedom of organic life.
+
+## DETAILED DESCRIPTION  
+The foundation for all natural life is a single seed--a base case, if you will. This tiny instance of life is multiplied hundreds and thousands of times, each with its own variances, to create a collection of organisms that are structurally the same but different in the unique idiosyncrasies they possess that set them apart from the rest. Logical methods and sets in computer science and math such as iteration, recursion and fractals are metaphorically analogous in structure to principles that exist in organic life. Structural drawings of trees and branching have become the graphical interpretation of many logical processes. In _Nature Study_, I will continue to explore these metaphors by visually juxtaposing the blocked and structured aesthetic of logical code with the depiction of organic and free natural organisms and environments that the logic generates. To do this, the bulk of my code will center around looping structures that include variance by incorporating random functions and perlin noise.
+
+## TECHNICAL NEEDS  
+The sketches for this project will be written and output in Processing. For this project I plan to use both online and print sources which include, but are not limited to: Daniel Shiffman’s _Nature of Code_, Processing references on topics such as L-systems, perlin noise, and 3D meshes, and Daniel Shiffman’s YouTube channel Coding Rainbow.
+
+## WHY?  
+This project will inspire new possibilities for an interdisciplinary collaboration with an ongoing musical project I periodically revisit entitled Floriography. Floriography explores the symbolism of a variety of flowers and plants through a narrative construction of their qualities and attributes via classical music. The compositions mimic the spiritual properties of organic life by incorporating a tone derived from folk tales about the plant from different cultures and depicts the physical appearance of the plant through looping structures that mimic fractals and branches and chordal harmonies that evoke very visual imaginations of environments.
+
+## INSPIRATION IMAGES  
+![](https://drive.google.com/a/stevens.edu/file/d/0B7xmWCPbMB1dWXZ0eWI3dXY1cnc/view?usp=sharing)
+
+Iterations of Diana Lange’s _Recursion Flower_
+
+![](https://drive.google.com/a/stevens.edu/file/d/0B7xmWCPbMB1dalYwYXJxdTlTNDg/view?usp=sharing)
+
+Unity Asset - TerrainComposer 2
