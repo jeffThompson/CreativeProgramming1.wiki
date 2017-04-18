@@ -18,7 +18,7 @@ I looked at a couple different Twitter bots that use image/video successfully. I
 ![](https://uproxx.files.wordpress.com/2015/02/say-anything-main-review.jpg?quality=100&w=650)
 ![](http://sadmoment.com/wp-content/uploads/2013/12/John-Cusacks-Boombox-Scene-In-Say-Anything-With-The-Classy-Music-Of-Our-Generation_408x408.jpg)  
 These two images are the source image and someone juxtaposing a modern song over the original footage. This show’s the same type of irony used within the same template although with a very different execution. I believe this template will produce similar results with many different song choices. I think a song where it doesn’t even have to play in order for the joke to be funny is extremely effective. Depending on what criteria I look for in my auxiliary audio could be very important in this regard. 
-![](http://imgur.com/HcacCiL)  
+![](http://i.imgur.com/HcacCiL.png)  
 This bot is good inspiration for my idea as it is a Twitter bot that involves automatically downloading source material on the Internet and then adding juxtaposing audio. While it is backwards in that the bot searches for video rather than audio, the two systems (@freezeframebot and my own) would have parallel structures. 
  
 This is a post from @ShitpostBot5000. This bot uses user submitted images and meme templates to post ridiculous photos. This is a good example of how a strong community can all have input on a bot’s success. It is related in that it uses an image template to generate tweets. 
