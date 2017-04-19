@@ -15,7 +15,9 @@ Hip-hip lyrics are often not literal. They make lots of references to other part
 A more detailed description of your project goes here. Try to paint a mental picture of your piece for us. Should be 1-3 paragraphs long.
 
 ## TECHNICAL NEEDS  
-
+https://pypi.python.org/pypi/Fuzzy
+https://genius.com/developers
+https://wiki.python.org/moin/PythonInMusic
 
 ## WHY?  
 I remember speaking with the father of one of my friends when I was a tween about rap music. He told me that most people don't actually know how to spell the word rap, because there is a silent "c" in front. I laughed it off at the time but as I've gotten older and my affinity for hip-hop has grown, it kinda breaks my heart. He really just didn't get it. He couldn't see the poetry in the lyrics, he didn't get the story being told, and he didn't see the references being made. Without that, all he saw was technically less challenging music with lots of curse words that was written by people he had prejudices against. 
