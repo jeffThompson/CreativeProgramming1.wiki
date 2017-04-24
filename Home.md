@@ -1,1 +1,1 @@
-Welcome to the CreativeProgramming1 wiki!
+Welcome to the Creative Programming 1 wiki! This includes final project documentation by Creative Programming students. (If you need to create your own page for your project, see the sample template on the right.)
