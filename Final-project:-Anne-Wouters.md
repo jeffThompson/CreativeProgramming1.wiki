@@ -19,6 +19,10 @@ With Processing, I’m going to create a program that generates random sorts of 
 
 The idea of my program is that when you open the program, there’s a button saying Create An Amazing Donut (or something catchy in that direction). When you click on this button, a random generated donut will pop up in the screen, with random colors and shapes. This could be with a nice animation. The whole style of the donuts will be in a sort of icon format, like the examples here below. But I maybe want to try to go nuts with the colors and shapes on top of the donuts, like using gradients or patterns (or maybe even moving things?) that normally are not that possible on real life donuts. Every time you click on the button, a new random generated donut will occur.
 
+Ideas for the topping:
+- Spickles
+
+
 
 
 ## TECHNICAL NEEDS
