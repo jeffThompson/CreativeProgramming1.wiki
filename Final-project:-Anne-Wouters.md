@@ -21,6 +21,9 @@ The idea of my program is that when you open the program, there’s a button say
 
 Ideas for the topping:
 - Spickles
+- Stripes
+- Flower figure withs tripes (or other symmetrical that sort of figures? Like star, raster)
+- Patterns
 
 
 
