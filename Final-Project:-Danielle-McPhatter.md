@@ -27,4 +27,4 @@ Tongass National Forest
 
 ## FINAL SKETCHES
 These are images of the final product of my study.
-![](https://drive.google.com/a/stevens.edu/file/d/0B7xmWCPbMB1dVVBPSFdiOUlwMWs/view?usp=sharing)
+![](https://flic.kr/p/UvyNTB)
