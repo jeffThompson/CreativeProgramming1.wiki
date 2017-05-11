@@ -70,3 +70,4 @@ Donuts in the form of icons research, different possibilities of showing a simpl
 ## FINAL PROJECT IMAGES
 
 ![Final donuts](http://anneelise.nl/finaldonuts.jpg)
+![Twitter screenshot](http://anneelise.nl/screenshot-twitter.jpg)
