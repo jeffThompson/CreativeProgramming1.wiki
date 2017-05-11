@@ -70,4 +70,8 @@ Donuts in the form of icons research, different possibilities of showing a simpl
 ## FINAL PROJECT IMAGES
 
 ![Final donuts](http://anneelise.nl/finaldonuts.jpg)
+A few examples of the donuts that came out of the generator
+
+
 ![Twitter screenshot](http://anneelise.nl/screenshot-twitter.jpg)
+Screenshot of the Twitter bot page. Link: https://twitter.com/EverydayDonut
