@@ -1,11 +1,13 @@
 Creative Programming Final Project Proposal
 
 Anne Wouters
-April 17th 2017
+May 2017
 
 
 
 # Random Donut Generator
+
+https://twitter.com/EverydayDonut
 
 
 
