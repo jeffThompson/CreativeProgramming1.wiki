@@ -19,6 +19,7 @@ Iterations of Diana Lange’s _Recursion Flower_
 Phyllotaxy in Aloe Vera & Sunflowers
 
 ![](https://www.minnesotawildflowers.info/udata/r9ndp23q/white/queen-annes-lace_0906_122828.jpg)
+
 Queen Anne's Lace
 
 ![](http://earthjustice.org/sites/default/files/styles/image_800x600/public/tongass-aerial-regrowth_shutterstock-800.jpg?itok=48Yw4aPm)
