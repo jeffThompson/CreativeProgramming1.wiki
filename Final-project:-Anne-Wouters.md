@@ -75,5 +75,5 @@ Donuts in the form of icons research, different possibilities of showing a simpl
 A few examples of the donuts that came out of the generator
 
 
-![Twitter bot screenshot](http://anneelise.nl/screenshot-twitter.jpg)
+![Twitter bot screenshot](http://anneelise.nl/twitter-screenshot.jpg)
 Screenshot of the Twitter bot page. Link: https://twitter.com/EverydayDonut
