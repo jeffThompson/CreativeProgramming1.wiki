@@ -30,9 +30,12 @@ These are images of the final product of my study.
 The first two strictly focus on L-systems & Probability via the use of Switch Cases.
 ![](https://c1.staticflickr.com/5/4174/34465131641_269dd3a507_b.jpg)
 ![](https://c1.staticflickr.com/5/4185/34465131581_7033830ce7_b.jpg)
+
 The next two explore Spiral Phyllotaxy, Probability, and other Circular Structures in plant life through their depictions of sunflowers. 
+
 ![](https://c1.staticflickr.com/5/4182/33785633963_1dea186996.jpg)
 ![](https://c1.staticflickr.com/5/4185/33785640923_734a9f0df0.jpg)
+
 The final two are iterations that incorporate both L-systems & Phyllotaxy. L-systems control the branching objects and Phyllotaxy controls how the branches spiral around the center flower.
 ![](https://c1.staticflickr.com/5/4167/34465129771_f0ecca9235_b.jpg)
 ![](https://c1.staticflickr.com/5/4169/34465129751_3604866abd_b.jpg)
