@@ -24,3 +24,7 @@ Queen Anne's Lace
 
 ![](http://earthjustice.org/sites/default/files/styles/image_800x600/public/tongass-aerial-regrowth_shutterstock-800.jpg?itok=48Yw4aPm)
 Tongass National Forest
+
+## FINAL SKETCHES
+These are images of the final product of my study.
+![](https://drive.google.com/a/stevens.edu/file/d/0B7xmWCPbMB1dVVBPSFdiOUlwMWs/view?usp=sharing)
