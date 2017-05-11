@@ -68,4 +68,3 @@ Donuts in the form of icons research, different possibilities of showing a simpl
 
 
 ## FINAL PROJECT IMAGES
-
