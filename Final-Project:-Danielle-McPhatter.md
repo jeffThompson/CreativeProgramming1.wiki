@@ -28,3 +28,8 @@ Tongass National Forest
 ## FINAL SKETCHES
 These are images of the final product of my study.
 ![](https://c1.staticflickr.com/5/4174/34465131641_269dd3a507_b.jpg)
+![](https://c1.staticflickr.com/5/4185/34465131581_7033830ce7_b.jpg)
+The first two strictly focus on L-systems & Probability via the use of Switch Cases.
+![](https://c1.staticflickr.com/5/4185/33785640923_734a9f0df0_b.jpg)
+![](https://c1.staticflickr.com/5/4182/33785633963_1dea186996_b.jpg)
+These two explore spiral phyllotaxy and other circular structures in plant life through its depiction of a sunflower. 
