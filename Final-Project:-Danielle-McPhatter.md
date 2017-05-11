@@ -27,4 +27,4 @@ Tongass National Forest
 
 ## FINAL SKETCHES
 These are images of the final product of my study.
-![](https://flic.kr/p/UvyNTB)
+![](https://c1.staticflickr.com/5/4174/34465131641_269dd3a507_b.jpg)
