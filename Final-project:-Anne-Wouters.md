@@ -69,4 +69,4 @@ Donuts in the form of icons research, different possibilities of showing a simpl
 
 ## FINAL PROJECT IMAGES
 
-![Final donuts](http://anneelise.nl/Donuts.jpg)
+![Final donuts](http://anneelise.nl/finaldonuts.jpg)
