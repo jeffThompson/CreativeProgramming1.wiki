@@ -11,32 +11,34 @@ April 17th 2017
 
 ## BIEF DESCRIPTION
 
-With Processing, I’m going to create a program that generates random sorts of donuts. The donuts that will come out of the program have different colors of dough, colors of frosting, and different forms and colors of topping. All the donuts will also have a random created creative amazing name.
+With Processing, I’m going to create a Twitter bot that generates random sorts of donuts. The donuts that will come out of the program have different colors of dough, frostings and toppings. All the donuts will also have a random created creative amazing name.
 
 
 
 ## DETAILED DESCRIPTION
 
-The idea of my program is that when you open the program, there’s a button saying Create An Amazing Donut (or something catchy in that direction). When you click on this button, a random generated donut will pop up in the screen, with random colors and shapes. This could be with a nice animation. The whole style of the donuts will be in a sort of icon format, like the examples here below. But I maybe want to try to go nuts with the colors and shapes on top of the donuts, like using gradients or patterns (or maybe even moving things?) that normally are not that possible on real life donuts. Every time you click on the button, a new random generated donut will occur.
+The idea of my Twitter bot is that it uploads a random generated donut everyday, that's why the name is EverydayDonut. The style of the donuts will be in a sort of icon format, like the example images in this wiki. The basic form of the donut is simple, a circle with a whole in it, but the difference everytime will be the colors. The donut will everytime be a different shade of brown or orange. The frosting has a fancy bright color, every color of the rainbow is possible for this. The toppings, circles and sprinkles, will be in disco colors, or all one color with different shades.
 
-Ideas for the topping:
-- Spickles
-- Stripes
-- Flower figure withs tripes (or other symmetrical that sort of figures? Like star, raster)
-- Patterns
+The possibilites for the donuts are:
+- Disco dip (circles)
+- Disco sprinkles
+- One colored sprinkles
+- Rainbow frosting
+- Gradient frosting
+- One color with different shades frosting
 
 
 
 
 ## TECHNICAL NEEDS
 
-To create this program, I will use Processing. I will have to do find how to create a button that can load the whole screen again, with a new generated donut. It would be cool if the animation could also run again. I wasn’t the best with animation, so I will learn more about that this way. 
+To create this Twitter Bot, I used Processing to set it up. Using mainly the shape ellipse I created the basis of the donut and the whole in the middle. I used the function random a lot to make as much as possible elements of the donut random. For the title of the donut, I needed a list of adjectives and nouns, so it would choose a random word from those lists, with the word 'donut' after it. I changed the color setting into HSB, to easily choose a certain color, or be able to choose if colors only would be light or dark, soft or strong (or some of these elements together). To start, the background has a random pastel color and the donut has a shade of brown/orange, to make it look like it's a real donut. After that, I call on a random number that will choose which sort of frosting the donut will have (the list here above). I tried to make all the colors together not to messy by making sure the color of the frosting or topping has the same color as the title of the donut above.
 
 
 
 ## WHY?
 
-I love this idea, because I love working with color combinations and the power of it. They can be so beautiful and create a nice feeling. I also liked the random assignments we did, how every time there is something completely new out of it, so that’s why it would be nice to do something with this. And I like the typical American donuts they have here :)
+I love this idea, because I love working with color combinations and the power of it. They can be so beautiful and create a nice feeling. I also liked the random assignments we did in class, how every time there is something completely new out of it, so that’s why it would be nice to do something with this. I'm really happy with my result and the fact that some color combinations you wouldn't expect and wouldn't think of yourself, sometimes look really nice when they random come out on the donuts. And I like the typical American donuts they have in this country :)
 
 ## INSPIRATION IMAGES
 
@@ -62,3 +64,8 @@ Inspiration for crazy beautiful color combinations and forms
 ![donut icon](https://d13yacurqjgara.cloudfront.net/users/309575/screenshots/2024615/donut_1x.png)
 
 Donuts in the form of icons research, different possibilities of showing a simplistic donut concept
+
+
+
+## FINAL PROJECT IMAGES
+
