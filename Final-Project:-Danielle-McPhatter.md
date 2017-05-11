@@ -1,7 +1,7 @@
-_Nature Study_ will be a portfolio of three to five Processing sketches that assess the parallels between the growth and variety of natural organisms and environments, and logic of looping architectures in code. The output will visually evaluate the relation between the logic of iteration in written code with sketches of objects or scenes that mimic the variance and freedom of organic life.
+_Nature Study_ is a portfolio of three to five Processing sketches that assess the parallels between the growth and variety of natural organisms and environments, and logic of looping architectures in code. The output visually evaluates the relation between the logic of iteration in written code with sketches of objects or scenes that mimic the variance and freedom of organic life.
 
 ## DETAILED DESCRIPTION  
-The foundation for all natural life is a single seed--a base case, if you will. This tiny instance of life is multiplied hundreds and thousands of times, each with its own variances, to create a collection of organisms that are structurally the same but different in the unique idiosyncrasies they possess that set them apart from the rest. Logical methods and sets in computer science and math such as iteration, recursion and fractals are metaphorically analogous in structure to principles that exist in organic life. Structural drawings of trees and branching have become the graphical interpretation of many logical processes. In _Nature Study_, I will continue to explore these metaphors by visually juxtaposing the blocked and structured aesthetic of logical code with the depiction of organic and free natural organisms and environments that the logic generates. To do this, the bulk of my code will center around looping structures that include variance by incorporating random functions and perlin noise.
+The foundation for all natural life is a single seed--a base case, if you will. This tiny instance of life is multiplied hundreds and thousands of times, each with its own variances, to create a collection of organisms that are structurally the same but different in the unique idiosyncrasies they possess that set them apart from the rest. Logical methods and sets in computer science and math such as iteration, recursion and fractals are metaphorically analogous in structure to principles that exist in organic life. Structural drawings of trees and branching have become the graphical interpretation of many logical processes. In _Nature Study_, I continue to explore these metaphors by visually juxtaposing the blocked and structured aesthetic of logical code with the depiction of organic and free natural organisms and environments that the logic generates. To do this, the bulk of my code centers around looping structures that include variance by incorporating random functions. The main algorithmic structures this study explores are Lindenmayer Systems, which simulate how plant-like structures segment into branches, and Spiral Phyllotaxy, which is a pattern that describes the organization of plant organs like leaves or seeds in plants like sunflowers and aloe vera. 
 
 ## TECHNICAL NEEDS  
 The sketches for this project will be written and output in Processing. For this project I plan to use both online and print sources which include, but are not limited to: Daniel Shiffman’s _Nature of Code_, Processing references on topics such as L-systems, perlin noise, and 3D meshes, and Daniel Shiffman’s YouTube channel Coding Rainbow.
@@ -14,11 +14,11 @@ This project will inspire new possibilities for an interdisciplinary collaborati
 ![](http://www.diana-lange.de/portfolio/generative/nature_of_code/img/ast_09.jpg)
 Iterations of Diana Lange’s _Recursion Flower_
 
-![](http://www.terraincomposer.com/wp-content/uploads/2016/03/TerrainComposer2_test2.jpg)
-Unity Asset - TerrainComposer 2
+![](https://upload.wikimedia.org/wikipedia/commons/c/c4/Aloe_polyphylla_spiral.jpg)
+![](https://s-media-cache-ak0.pinimg.com/736x/c7/09/bc/c709bcae87f482f80c0a49da241f3cd7.jpg)
+Phyllotaxy in Aloe Vera & Sunflowers
 
 ![](http://www.ediblewildfood.com/images/queen-annes-lace-pictures/queen-annes-lace-flower.jpg)
-
 Queen Anne's Lace
 
 ![](http://earthjustice.org/sites/default/files/styles/image_800x600/public/tongass-aerial-regrowth_shutterstock-800.jpg?itok=48Yw4aPm)
