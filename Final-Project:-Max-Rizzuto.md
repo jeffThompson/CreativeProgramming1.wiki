@@ -53,6 +53,11 @@ Here is a Viceland promo featuring a CRT. I’ve seen a couple of these and I al
  
 ![](http://i.imgur.com/kpNaKdD.jpg)
 
+Here is an oscilloscope playing oscilloscope music.
+![Oscilloscope Music](http://i.imgur.com/NZscuQ6.jpg)
+Its pretty cool, the Cathode Ray tube's style is really cool in this example. It would have been cool to make a globe but that would have been really taxing on the Pi. 
+
+
 
 Here are some screen shots from a vintage computer graphics video. Its pretty cool, pretty simple, along the lines of what I am aiming for…
 
