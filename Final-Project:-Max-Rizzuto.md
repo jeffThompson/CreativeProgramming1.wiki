@@ -1,10 +1,11 @@
-# RETRO TELEVISION GRAPHICS PROJECT![Sort of a Tesseract](http://i.imgur.com/387aQe2.jpg)
+# RETRO TELEVISION GRAPHICS PROJECT
 
 Not too long ago I sourced a 36 year old Zenith travel television from a Goodwill in Journal Square. I plugged it in at the store and bought it after the screen sprung to life with static. The idea: return the analog television to its former glory. I didn’t want the TV to be a focal point in whatever space I put it in, rather I liked the idea of it being a peripheral, like a painting – a novelty item that speaks for itself and doesn’t interfere with conversation, contrary to a television's traditional effect on a space. It would be mute and autonomous, doing its own thing.
  
 In the name of keeping it retro and relatively smooth running, lightweight processing sketches would be projected on the screen. With simplicity, the final product could remain casual and the visuals could stay engaging longer before getting old - not to mention operate within the humble Pi's (...) hardware limitations. So that's what I did.
   
-IMAGES HERE!!!
+![Sort of a Tesseract](http://i.imgur.com/387aQe2.jpg)![My Favorite Sketch](http://i.imgur.com/eIXJeWU.jpg)
+
 
 # DESCRIPTION
 At this time, the television operates as intended. A singular power supply provides power for the entire unit and all of its components, the case remains unmodified at this time with the exception of a small piece of plastic cut away to accommodate the auxiliary antenna input. Upon being plugged in, the Raspberry Pi boots and the tube spring to life. After the Pi completes all of its necessary start-up procedures it auto-starts a bash script that selects one of the 10 sketches and executes it. The sketches are all very simple, white on black, and optimized for the Pi and the television screen. Between sketches, the Pi shows an undecorated terminal window that prints information on the current sketch. Without some serious hacking, the Raspberry Pi Zero lacks any audio output, this is fine because the television was never intended to be a focal point. So at this time, the television is mute... sort of, some of the sketches create (what I surmise to be) ambient interference with the RF modulator and generate some eerie sounds. Not explicitly my intention but an interesting outcome nevertheless. At this time, the television operates without almost any user input, which I consider a relative success. Below are some pictures of the television running. 
@@ -21,7 +22,7 @@ Below are some poorly screenshot images of the RF Modulator and the smaller comp
 
 This diagram includes an audio input, I had originally planned to integrate some sort of audio and using a "Phat Dac" (a Dac board for the Pi Zero) I could get 3.5mm out. This was scrapped for design reasons and time restraints.  
 
-As for software needs, <s>I plan on using python as I already know a thing or two about it, and it would be a hell of a lot easier coding it on my laptop rather than on the Pi’s Linux terminal.</s> Although Python would have been a hell of a lot easier, I decided to torture myself and coded the Bash script on the television its self, why you ask? I have no idea. I'm not going to go into specifics about the sketches as they are fairly rudimentary. I will, however, share that there was far more hacking that I had previously imagined to get the Pi to auto-start my script. After scouring the internet I figured it out but it wasn't easy. Furthermore, I had to hide the mouse, which on startup is by default in the center of the screen. I found some config files to move it off screen which was nice. I also had to manually dial in the screen resolution, which was a pain and required countless restarts all in order to get the GUI to be hidden out of sight. I considered booting i3 (a tiled window manager) onto the Pi and forgoing a GUI altogether, but I figured it was more trouble than it was worth. I had to go into the LXDE config files to change the text and window colors to black as to appear invisible -- it's safe to say that right now I am the only person who knows how to navigate the computer because all of the menus are present, yet hidden. There was a lot of spam clicking throughout the duration of the build looking for buttons hidden off screen, or menus that needed to be dragged to be readable. I also had to keep the screen from falling asleep, this proved to be relativly simple.
+As for software needs, <s>I plan on using python as I already know a thing or two about it, and it would be a hell of a lot easier coding it on my laptop rather than on the Pi’s Linux terminal.</s> Although Python would have been a hell of a lot easier, I decided to torture myself and coded the Bash script on the television its self, why you ask? I have no idea. After teaching myself a little bit of bash I set about making the code. I'm not going to go into specifics about the sketches as they are fairly rudimentary. I will, however, share that there was far more hacking that I had previously imagined to get the Pi to auto-start my script. After scouring the internet I figured it out but it wasn't easy. Furthermore, I had to hide the mouse, which on startup is by default in the center of the screen. I found some config files to move it off screen which was nice. I also had to manually dial in the screen resolution, which was a pain and required countless restarts all in order to get the GUI to be hidden out of sight. I considered booting i3 (a tiled window manager) onto the Pi and forgoing a GUI altogether, but I figured it was more trouble than it was worth. I had to go into the LXDE config files to change the text and window colors to black as to appear invisible -- it's safe to say that right now I am the only person who knows how to navigate the computer because all of the menus are present, yet hidden. There was a lot of spam clicking throughout the duration of the build looking for buttons hidden off screen, or menus that needed to be dragged to be readable. I also had to keep the screen from falling asleep, this proved to be relatively simple.
 
 Below are some pictures of the project in the works...
 ![back of the televion](http://i.imgur.com/vhsNegp.jpg)
@@ -38,11 +39,6 @@ Here is a Viceland promo featuring a CRT. I’ve seen a couple of these and I al
  
 ![](http://i.imgur.com/kpNaKdD.jpg)
 
-An image of an oscilloscope playing ‘oscilloscope music’ – tones that when run through an oscilloscope are visualized into recognizable… things, in this case, the earth. 
-
-![](http://i.imgur.com/NZscuQ6.jpg)
-
-Here is a video of the oscilloscope music being played, I personally find it exceedingly irritating but it’s cool nevertheless: https://youtu.be/ZaTuFB5QXHo?t=364
 
 Here are some screen shots from a vintage computer graphics video. Its pretty cool, pretty simple, along the lines of what I am aiming for…
 
