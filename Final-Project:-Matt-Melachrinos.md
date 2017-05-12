@@ -1,7 +1,7 @@
 Rap lyrics are incredible works of poetry. Rap often gets a bad, erm, rap because it is often very difficult to keep track of everything going on in a track while using only your ears. I want to make an application that visually shows the value in the words of a track.
 
 ## DETAILED DESCRIPTION  
-There are three main things that go into the words of a hip-hop song: timing, rhyming, and the lyrics themselves. 
+There are three main things that go into the words of a hip-hop song: timing, rhyming, and the lyrics themselves. My application at it's current state shows 2.5 of these well. The annotations are still not working correctly.
 
 *Timing*
 Rap lyrics are normally broken down into 4 beat bars. Rappers have played with how the lyrics fall on these bars in a myriad of different ways. Everything from saying words between beats, to having the beat happen on the part of the word that is traditionally not emphasized, to spreading a word out over multiple beats. This is totally lost when looking at lyrics though as they just show the words themselves. I want to visually show where the beats are in the lyrics.
@@ -12,12 +12,9 @@ Everyone knows rhyming is a huge part of raps. Hip-hop artists do crazy things i
 *Lyrics*
 Hip-hip lyrics are often not literal. They make lots of references to other parts of culture or other raps. They can also be cryptic or difficult to understand what is really being said. Sometimes rappers even do this intentionally like Kendrick Lamar did with "Swimming Pools (Drank)". On first listen it just sounds like another party anthem about getting drunk and having a good time. When you listen closer though, or look at the lyrics, you beging to see that it's actually a heart wrenching story of the artists history with alcohol from when he was a boy and saw his grandfather abusing it, to become the abuser of the substance himself. With Genius's anotations, I want to help make the lyrics clear to the reader.
 
-A more detailed description of your project goes here. Try to paint a mental picture of your piece for us. Should be 1-3 paragraphs long.
 
 ## TECHNICAL NEEDS  
-https://pypi.python.org/pypi/Fuzzy
-https://genius.com/developers
-https://wiki.python.org/moin/PythonInMusic
+For this project, I used Sketch 3 to build my wireframes and Image assets. I used Audacity to trim my audio files to only play the first verse. I used processing obviously to build my entire application. I used the Minim library to play the audio file.
 
 ## WHY?  
 I remember speaking with the father of one of my friends when I was a tween about rap music. He told me that most people don't actually know how to spell the word rap, because there is a silent "c" in front. I laughed it off at the time but as I've gotten older and my affinity for hip-hop has grown, it kinda breaks my heart. He really just didn't get it. He couldn't see the poetry in the lyrics, he didn't get the story being told, and he didn't see the references being made. Without that, all he saw was technically less challenging music with lots of curse words that was written by people he had prejudices against. 
