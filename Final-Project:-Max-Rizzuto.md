@@ -15,7 +15,7 @@ At this time, the television operates as intended. A singular power supply provi
 This is one of the optimized sketches. Previous iterations revolved around Sin and Cos functions, but they proved to be a bit too labor intensive for the small processor. I really like how this sketch looks on the screen.
 
 ![the screen between sketches](http://i.imgur.com/uRicO5k.jpg)
-In between sketches there is a small line of code run in an undecorated terminal window that displays the sketch number, this is what it looks like. 
+In between sketches, there is a small message echoed in an undecorated terminal window that displays the sketch number, this is what it looks like. 
 
 
  
