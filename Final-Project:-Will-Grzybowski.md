@@ -12,7 +12,11 @@ I made this project because I have always enjoyed video games, and being that Sp
 
 PROJECT IMAGES
 
+How the game starts out:
 
+The ending of a very close game
+
+The "Game Over" screen
 
 INSPIRATION IMAGES
 
