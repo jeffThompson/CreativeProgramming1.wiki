@@ -51,26 +51,3 @@ Here are some screen shots from a vintage computer graphics video. Its pretty co
 Video Link: https://www.youtube.com/watch?v=LaarVR1AOvs
 
 # ANYTHING ELSE
-Okay, so bear with me. You have made it this far so here is some other content that inspired the project, albeit indirectly…
-
-I think it’s only fair if I flag the following links as absolute B A N G E R S... 
-Start with a classic:  リサフランク420 / 現代のコンピュー
-https://www.youtube.com/watch?v=cU8HrO7XuiE
-
-Followed by the obligatory S I M P S O N S  W A V E ... https://www.youtube.com/watch?v=rTfa-9aCTYg
-
-And finally a NSFW inspo tribute: it’s just Yung Lean, but he’s pretty wild so I’m still going to flag it N S F W WORK...
- 
-![](http://i.imgur.com/IDTi9E1.png)
-
-Video Link: https://www.youtube.com/watch?v=stgrSjynPKs
-
-
- S o R e m e b e r T o S t a y C h i l l M y D u d e s ,,, 
- T h e A E S T H E T I C !!!!!111 
-コンピュ! リサフランク420!!  ~ ~ ~ ~ … … … … 
-
-
-
-
-I would like to apologize in advance for the above. I couldn’t resist. 
