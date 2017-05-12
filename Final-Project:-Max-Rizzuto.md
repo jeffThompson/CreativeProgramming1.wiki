@@ -38,7 +38,10 @@ Just a picture of the guts of the television, all of these components fit not so
 ![~./config | grep "please work"](http://i.imgur.com/zRF69jO.jpg)
 I was up late finalizing the sketches and system config, just a picture of what it looks like working on the television.
 ![Bash Code in Notepad++](http://i.imgur.com/KQpfPW5.jpg)
-Just a screen cap of the bash code, it is pretty plain and simple. The TODO that I never got around to would have made it really easy for me to test the code on my Antegros partition but once I got it working I was too exhausted to even consider accommodating different operating systems.
+Just a screen cap of the bash code, it is pretty plain and simple. 
+It sets the sketch to run "choice" to a random number 1 - 10 and echos the selection into the terminal and waits 150 seconds until terminating the script (150 seconds being the time I decided that each sketch should run)
+A while loop calls the code and clears the screen. 
+The TODO that I never got around to would have made it really easy for me to test the code on my Antegros partition but once I got it working I was too exhausted to even consider accommodating different operating systems.
 
 # WHY?
 Much of my interest in this project started with my interest in vintage technology at large, however it became a real possibility the moment I saw the CRT television in Goodwill. I really like the idea of giving the vintage tech new life. With no means of playing video as ‘they’ stopped broadcasting over the air years ago, I find myself with a fully functional piece of kit that has out lived the infrastructure that supported it. This of course saddened me, so I thought up a way to revive the old television. I like idea of the static and the glitches and the cheap vintage plastics, I like the idea of it being appreciated for what it was and what it continues to be. I like the form factor and space it takes up, and I really like the idea of it taking on a new role in a space, no longer as a means of viewing content, but as a holistic ‘piece’ unto its self – a medium that is just as much the subject as the media it plays. I like the idea of the television taking the place of a painting, or a statue - silently contributing to the space, a topic of conversation.
