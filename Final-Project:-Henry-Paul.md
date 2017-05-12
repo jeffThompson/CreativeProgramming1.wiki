@@ -46,7 +46,7 @@ Seamlessly transitions between 4 different phases of the day with their own colo
 Seagulls fly across the top of the screen at random intervals. 
 Can hit 'Esc' to quit.
 
-## WHAT I WOULD HAVE LIKED TO IMPLEMENT
+## FEATURES I WOULD HAVE LIKED TO IMPLEMENT
 Unfortunately, the standard Windows file format for screensaver, .scr, is heavily deprecated. Although little more than an .exe wrapper (creating major security problems), to use it, you need to write a program in C that can accept certain specific command line arguments. Processing cannot export an application this way, and so it would have needed some kind of wrapper, a feature beyond the scope of this project. 
 
 I would have liked to add additional animations, but the way I designed the Animation class made it very difficult to use transparency in animations, making new additions very tedious and difficult. I think I should have either written the class differently, or used a language other than Processing; I am not sure whether it was really Processing that limited me or not. Namely, the fact that when you use image(), you can't 'delete' the image from the screen without drawing on top made things difficult. 
@@ -71,4 +71,4 @@ I could have added some kind of menu to adjust variables with the display; how o
       }
     }
 
-The code that drives the animations. Takes frame rate and whether an animation is to be looped or not into account.
+The code that drives the animations. Called inside the draw() loop. Takes frame rate and whether an animation is to be looped or not into account.
