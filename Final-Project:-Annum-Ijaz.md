@@ -17,11 +17,11 @@ This picture represents another game called angry bird. It shows how the bird is
 This picture inspired me to incorporate this unicorn in my game for this project.
   
 IMAGES OF THE PROJECT
- This picture represents how the unicorn has fallen down and the game has ended, as the user didn’t click the mouse.
+This picture represents how the unicorn has fallen down and the game has ended, as the user didn’t click the mouse.
  
- This picture represents the unicorn crossing between the pipes, and the score is represented in the upper right corner.
+This picture represents the unicorn crossing between the pipes, and the score is represented in the upper right corner.
 
- This picture represents that the game is over after the unicorn hit the pipe, and the score of the game is displayed.
+This picture represents that the game is over after the unicorn hit the pipe, and the score of the game is displayed.
 
 LESSONS LEARNED
 This project allowed me to learn about the different aspects of coding. It exposed me to learn how one can create a game by learning the different features, and incorporating them into code language. Specifically, I learned how to use different images without creating them manually. I also learned how to make a collision, and how to make the program respond to the collision. Moreover, I learned the different techniques required to make something move continuously, and then repeat itself after a time interval. In general, I feel that it has been a valuable learning experience, and I would love to use these skills acquired in the future.   
