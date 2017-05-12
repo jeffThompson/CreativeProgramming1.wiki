@@ -5,6 +5,7 @@ Not too long ago I sourced a 36 year old Zenith travel television from a Goodwil
 In the name of keeping it retro and relatively smooth running, lightweight processing sketches would be projected on the screen. With simplicity, the final product could remain casual and the visuals could stay engaging longer before getting old - not to mention operate within the humble Pi's (...) hardware limitations. So that's what I did.
   
 ![Sort of a Tesseract](http://i.imgur.com/387aQe2.jpg)![My Favorite Sketch](http://i.imgur.com/eIXJeWU.jpg)
+One of my favorite sketches running, this I feel embodies what the project is all about. 
 
 
 # DESCRIPTION
@@ -26,8 +27,11 @@ As for software needs, <s>I plan on using python as I already know a thing or tw
 
 Below are some pictures of the project in the works...
 ![back of the televion](http://i.imgur.com/vhsNegp.jpg)
+Just a picture of the guts of the television, all of these components fit not so nicely in the back of the box. The repurposed battery compartment is something I think is really neat.
 ![~./config | grep "please work"](http://i.imgur.com/zRF69jO.jpg)
-
+I was up late finalizing the sketches and system config, just a picture of what it looks like working on the television.
+![Bash Code in Notepad++](http://i.imgur.com/KQpfPW5.jpg)
+Just a screen cap of the bash code, it is pretty plain and simple. The TODO that I never got around to would have made it really easy for me to test the code on my Antegros partition but once I got it working I was too exhausted to even consider accommodating different operating systems.
 
 # WHY?
 Much of my interest in this project started with my interest in vintage technology at large, however it became a real possibility the moment I saw the CRT television in Goodwill. I really like the idea of giving the vintage tech new life. With no means of playing video as ‘they’ stopped broadcasting over the air years ago, I find myself with a fully functional piece of kit that has out lived the infrastructure that supported it. This of course saddened me, so I thought up a way to revive the old television. I like idea of the static and the glitches and the cheap vintage plastics, I like the idea of it being appreciated for what it was and what it continues to be. I like the form factor and space it takes up, and I really like the idea of it taking on a new role in a space, no longer as a means of viewing content, but as a holistic ‘piece’ unto its self – a medium that is just as much the subject as the media it plays. I like the idea of the television taking the place of a painting, or a statue - silently contributing to the space, a topic of conversation.
