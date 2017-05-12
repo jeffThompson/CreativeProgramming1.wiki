@@ -26,7 +26,7 @@ Maybe this is a crazy picture, but I want to do some similar camera effects like
 ![](https://image.winudf.com/v2/image/Y29tLmFuZHJvaWRzeC5oZWxpdW12aWRlb2NoYW5nZXIud2FycGluZ19zY3JlZW5zaG90c181X2MwZTA2ODA5/screen-4.jpg?h=800&fakeurl=1&type=.jpg) <br>
 A really funny effect. from both of pictures I find camera effect is a really interesting project for me.
 
-
+# My final project
 Following pictures is my project pictures: 
 Press 1:
 ![camera effect 1](https://github.com/AlienVic/HAR-271-A/blob/master/camer_2.png) <br>
