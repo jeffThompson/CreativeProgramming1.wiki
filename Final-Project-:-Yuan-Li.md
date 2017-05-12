@@ -6,11 +6,13 @@ The project what I have done is about camera effects. In this project, we could 
 
 # TECHNICAL NEEDS
 
+To capture or preview video from the device's camera, you use the Capture object as described in Basic photo, video, and audio capture with Capture. After you have initialized the Capture object, you can add one or more video effects to the preview or capture stream, passing in an object representing the effect to be added, and a member of the Camera Image stream whether the effect should be added to the camera's preview stream or the record stream
+
 Tool: Processing <br>
 Library: video <br>
 Language: Java
 
-First, I used the processing and java language to programming and I need to learn some acknowledge about video of processing. I must use some actions about mouse and keyboard. In project, I also need to know many points about pixel. 
+I used the processing and java language to programming and I need to learn some acknowledge about video of processing. I must use some actions about mouse and keyboard. In project, I also need to know many points about pixel. 
 And how to deal with the pixels of camera image.
 
 # WHY?
