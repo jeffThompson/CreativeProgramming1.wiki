@@ -53,3 +53,6 @@ Video Link: https://www.youtube.com/watch?v=LaarVR1AOvs
 
 # ANYTHING ELSE
 Using the Pi Zero to any capacity is really a chore. It's slow, as you would imagine, but it's also lacking enough power from its USB port (singular) to accept my USB Mouse without sapping itself dry of power and shutting down. The same happened when I tried to plug in a USB hub. After scouring around and borrowing some peripherals from some friends, I managed to get a working keyboard and mouse. 
+
+In the future, if I do decide to add audio this is how Im going to do it. Rather than using a dac, this USB to 3.5mm audio jack could work nicely. I would need to solder straight onto the usb terminals to save space.
+![USB to 3.5mm](http://i.imgur.com/GM9wm0k.jpg)
