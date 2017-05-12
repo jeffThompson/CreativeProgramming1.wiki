@@ -26,3 +26,9 @@ I ended up implementing the project in its entirety in Processing.
 ![](https://www.news.virginia.edu/sites/default/files/article_image/fornax_dwarf_galaxy_header_5-2.jpg)
 
 ## Final Sketches
+
+![](https://raw.githubusercontent.com/fbueti/written-in-the-stars/master/final_project/constellations/constellation25201710584140.png)
+A single constellation.
+
+![](https://raw.githubusercontent.com/fbueti/written-in-the-stars/master/final_project/galaxy.png)
+The Entire Galaxy so far!
