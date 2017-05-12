@@ -41,9 +41,13 @@ The dark night; notice the shadow of the tree has disappeared. A seagull has mad
 
 ## PROJECT FEATURES
 Scales to any display size.
+
 The cursor is hidden.
+
 Seamlessly transitions between 4 different phases of the day with their own color schemes; sunrise, daytime, sunset, and nighttime, based on the computer's clock.
+
 Seagulls fly across the top of the screen at random intervals. 
+
 Can hit 'Esc' to quit.
 
 ## FEATURES I WOULD HAVE LIKED TO IMPLEMENT
