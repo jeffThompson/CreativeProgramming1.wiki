@@ -1,4 +1,4 @@
-##BEAT BOUNCE
+## BEAT BOUNCE
 
 The goal of this project was to create a game that intensifies the music listening experience by providing interactivity and unique visualizations that are generated based on the song of choice.
 
