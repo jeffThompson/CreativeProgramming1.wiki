@@ -55,20 +55,20 @@ I could have added some kind of menu to adjust variables with the display; how o
 
 ## COOL CODE
 
-`   void display(float xpos, float ypos) {`
-     `if (count == framerate) {`
-       `if (isOneTime) {`
-         `if (frame < imageCount - 1) {`
-           `frame+=1;`
-         `}`
-       `} else {`
-         `frame = (frame+1) % imageCount;`
-       `}`
-       `image(images[frame], xpos, ypos);`
-       `count = 0;`
-     `} else {`
-       `count +=1;`
-     `}`
-   `}`
+    void display(float xpos, float ypos) {
+      if (count == framerate) {
+        if (isOneTime) {
+          if (frame < imageCount - 1) {
+            frame+=1;
+          }
+        } else {
+          frame = (frame+1) % imageCount;
+        }
+        image(images[frame], xpos, ypos);
+        count = 0;
+      } else {
+        count +=1;
+      }
+    }
 
 The code that drives the animations. Takes frame rate and whether an animation is to be looped or not into account.
