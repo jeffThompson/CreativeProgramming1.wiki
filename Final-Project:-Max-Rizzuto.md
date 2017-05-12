@@ -12,29 +12,22 @@ At this time, the television operates as intended. A singular power supply provi
 # TECHNICAL NEEDS
 At the back of the television there are posts for an “ANT INPUT” which was my way in, I used a "Compact RF Modulator" ($6.00 off amazon) to convert the Pi's composite video output to a radio frequency and then, connected the antenna cable to the television's auxiliary antenna nodes. The RF Modulator said to have needed 9 volts to operate, while the Pi Zero needed 5 volts, and the television demanded 12 volts. I figured I could get away with running the RF Modulator on 5 volts so I got a 3 amp power converter (I know, 3 amp) and soldered it straight to the television's board. I knew that I would need a new power supply so I bought one off amazon and planned to solder the television's existing power cable plug to the new power cord... but the one I bought fit just perfectly out of the box so that's cool. The RF Modulator worked just fine running on a lower voltage and although the circuitry wasn't ideal, it worked as planned. I had a good time worrying about the unit shorting and catching fire so I taped up all the possible culprits and fashioned some dividers for the RF Modulator and the Pi for the back of the box.
 
-Hardware aside 
+Below are some poorly screenshot images of the RF Modulator and the smaller components I had to pick up to get the signal to the TV, as well as a primitive wiring diagram for how all of the components will connect.
 
 ![](http://i.imgur.com/i0ECIHK.png)
-	
-
-
 ![](http://i.imgur.com/EO5aWxP.png)
-
-Additionally, I am trying to contain all the components in a project box affixed to the back of the television. I understand that, with all the components being quite large this will be difficult but I believe it will pay off. It looks like the RF modulator needs its own power supply; It would be great if the television, RF Modulator, and Raspberry Pi were all powered by the same plug, however the television cautions users to use only Zenith AC adapter to power the box. So, in the name of not starting an electrical fire, I am leaning towards the television will get its own wall wart and I will look into powering both the Raspberry Pi and RF Modulator from the same plug. 
-
-I’ve already got a Pi Zero which, with its small form factor, would be great. However, it has come to my attention that running processing sketches on the Pi might be a bit ambitious for the poor little processor. I’ve opted to play it by ear and see how it works out, if the Pi can’t in fact run the sketches, perhaps I will save them as looping gifs and have a python script play the gifs in succession. 
-
-Here is a mockup of what the wiring will end up looking like:
-
 ![](http://i.imgur.com/EsT9YwK.png)
 
-Notice the 3.5 to RCA connection from the Pi, I’m entertaining the possibility of integrating audio but have some reservations, perhaps I will make an audio out jack to attach an external speaker as to avoid the tinny 36 year old built in driver. 
+This diagram includes an audio input, I had originally planned to integrate some sort of audio and using a "Phat Dac" (a Dac board for the Pi Zero) I could get 3.5mm out. This was scrapped for design reasons and time restraints.  
 
+As for software needs, <s>I plan on using python as I already know a thing or two about it, and it would be a hell of a lot easier coding it on my laptop rather than on the Pi’s Linux terminal.</s> Although Python would have been a hell of a lot easier, I decided to torture myself and coded the Bash script on the television its self, why you ask? I have no idea. I'm not going to go into specifics about the sketches as they are fairly rudimentary. I will, however, share that there was far more hacking that I had previously imagined to get the Pi to auto-start my script. After scouring the internet I figured it out but it wasn't easy. Furthermore, I had to hide the mouse, which on startup is by default in the center of the screen. I found some config files to move it off screen which was nice. I also had to manually dial in the screen resolution, which was a pain and required countless restarts all in order to get the GUI to be hidden out of sight. I considered booting i3 (a tiled window manager) onto the Pi and forgoing a GUI altogether, but I figured it was more trouble than it was worth. I had to go into the LXDE config files to change the text and window colors to black as to appear invisible -- it's safe to say that right now I am the only person who knows how to navigate the computer because all of the menus are present, yet hidden. There was a lot of spam clicking throughout the duration of the build looking for buttons hidden off screen, or menus that needed to be dragged to be readable. I also had to keep the screen from falling asleep, this proved to be relativly simple.
 
-As for software needs, I plan on using python as I already know a thing or two about it, and it would be a hell of a lot easier coding it on my laptop rather than on the Pi’s Linux terminal. Furthermore, I plan on using processing to generate retro graphics to be played on the television. I don’t exactly know how I will execute this but, like the Pi, I will play it by ear. 
+Below are some pictures of the project in the works...
 
 # WHY?
 Much of my interest in this project started with my interest in vintage technology at large, however it became a real possibility the moment I saw the CRT television in Goodwill. I really like the idea of giving the vintage tech new life. With no means of playing video as ‘they’ stopped broadcasting over the air years ago, I find myself with a fully functional piece of kit that has out lived the infrastructure that supported it. This of course saddened me, so I thought up a way to revive the old television. I like idea of the static and the glitches and the cheap vintage plastics, I like the idea of it being appreciated for what it was and what it continues to be. I like the form factor and space it takes up, and I really like the idea of it taking on a new role in a space, no longer as a means of viewing content, but as a holistic ‘piece’ unto its self – a medium that is just as much the subject as the media it plays. I like the idea of the television taking the place of a painting, or a statue - silently contributing to the space, a topic of conversation.
+
+At the end of the day, I think my vision has been imagined. However I do not believe it is finished, there is still plenty more that I can do to refine and fine tune the television in the future, maybe make use of the GPIO pins on the Pi Zero. 
 
 # INSPIRING IMAGES
 Here is a Viceland promo featuring a CRT. I’ve seen a couple of these and I always thought it was really cool. 
@@ -54,3 +47,4 @@ Here are some screen shots from a vintage computer graphics video. Its pretty co
 Video Link: https://www.youtube.com/watch?v=LaarVR1AOvs
 
 # ANYTHING ELSE
+Using the Pi Zero to any capacity is really a chore. It's slow, as you would imagine, but it's also lacking enough power from its USB port (singular) to accept my USB Mouse without sapping itself dry of power and shutting down. The same happened when I tried to plug in a USB hub. After scouring around and borrowing some peripherals from some friends, I managed to get a working keyboard and mouse. 
