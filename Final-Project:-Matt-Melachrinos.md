@@ -23,7 +23,7 @@ I want to make hip-hop more accessible to dumb white people.
 
 ## INSPIRATION IMAGES  
 [The video that inspired the project](https://www.youtube.com/watch?v=QWveXdj6oZU)
-![](http://i.imgur.com/a/VOxAa)
+![](http://i.imgur.com/QFQt3lF.png)
 
 
 ## ANYTHING ELSE  
