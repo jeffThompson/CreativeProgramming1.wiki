@@ -1,4 +1,4 @@
-# RETRO TELEVISION GRAPHICS PROJECT
+![back of the televion](http://i.imgur.com/vhsNegp.jpg)# RETRO TELEVISION GRAPHICS PROJECT
 Not too long ago I sourced a 36 year old Zenith travel television from a Goodwill in Journal Square. I plugged it in at the store and bought it after the screen sprung to life with static. The idea: return the analog television to its former glory. I didn’t want the TV to be a focal point in whatever space I put it in, rather I liked the idea of it being a peripheral, like a painting – a novelty item that speaks for itself and doesn’t interfere with conversation, contrary to a television's traditional effect on a space. It would be mute and autonomous, doing its own thing.
  
 In the name of keeping it retro and relatively smooth running, lightweight processing sketches would be projected on the screen. With simplicity, the final product could remain casual and the visuals could stay engaging longer before getting old - not to mention operate within the humble Pi's (...) hardware limitations. So that's what I did.
