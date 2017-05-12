@@ -2,7 +2,7 @@ The project is about camera effects.
 
 # DETAILED DESCRIPTION
 
-The project what I have done is about camera effects. In this project, we could update the image of camera by press the key board and mouse. 
+The project what I have done is about camera effects. In this project, we could update the image of camera by press the key board and mouse. these maybe funny effects but they’re not for anyone who has a complex about the way they look! There are loads of different styple features including the ability to make yourself look strange.
 
 # TECHNICAL NEEDS
 
