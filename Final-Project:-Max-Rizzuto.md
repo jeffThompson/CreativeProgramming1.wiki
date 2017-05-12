@@ -39,7 +39,7 @@ Just a picture of the guts of the television, all of these components fit not so
 I was up late finalizing the sketches and system config, just a picture of what it looks like working on the television.
 ![Bash Code in Notepad++](http://i.imgur.com/KQpfPW5.jpg)
 Just a screen cap of the bash code, it is pretty plain and simple. 
-It sets the sketch to run "choice" to a random number 1 - 10 and echos the selection into the terminal and waits 150 seconds until terminating the script (150 seconds being the time I decided that each sketch should run)
+It sets the sketch to run "choice" to a random number 1 - 10 and echos the selection into the terminal and waits 150 seconds until terminating the script (150 seconds being the time I decided that each sketch should run).
 A while loop calls the code and clears the screen. 
 The TODO that I never got around to would have made it really easy for me to test the code on my Antegros partition but once I got it working I was too exhausted to even consider accommodating different operating systems.
 
