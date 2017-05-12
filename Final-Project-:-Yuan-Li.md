@@ -1,4 +1,4 @@
-The project is about camera effects.
+The project is to create some camera effects.
 
 # DETAILED DESCRIPTION
 
