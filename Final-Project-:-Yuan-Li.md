@@ -17,11 +17,15 @@ And how to deal with the pixels of camera image.
 
 # WHY?
 
-Maybe Camera is a normal project, but I think camera effects is a very interesting thing for people. If these camera effect is used in people's phone. I think this maybe could please people.   
+The reason why I do this project is I usually see some funny picture in instagram. Then I think why I do not do something 
+ that can make video or photo funny or make them be more interesting. If these camera effect is used in people's phone, camera effects would be a very interesting thing for people.
 
 # INSPIRATION IMAGES
-![](http://mobile.softpedia.com/screenshots/Camera-Effects-Android_5.jpg)
-Maybe this is a crazy picture, but I want to do some similar camera effects like this.
+![](http://mobile.softpedia.com/screenshots/Camera-Effects-Android_5.jpg) <br>
+Maybe this is a crazy picture, but I want to do some similar camera effects like this. <br>
+![](https://image.winudf.com/v2/image/Y29tLmFuZHJvaWRzeC5oZWxpdW12aWRlb2NoYW5nZXIud2FycGluZ19zY3JlZW5zaG90c181X2MwZTA2ODA5/screen-4.jpg?h=800&fakeurl=1&type=.jpg) <br>
+A really funny effect. from both of pictures I find camera effect is a really interesting project for me.
+
 
 Following pictures is my project pictures: 
 Press 1:
