@@ -40,3 +40,5 @@ In a sentence, I want to make hip-hop more accessible to dumb white people.
 [The video that inspired the project](https://www.youtube.com/watch?v=QWveXdj6oZU)
 ![](http://i.imgur.com/QFQt3lF.png)
 ![](https://i.ytimg.com/vi/9gJyC5hTpWI/hqdefault.jpg)
+
+[Text Info](http://usabilitynews.org/a-comparison-of-popular-online-fonts-which-size-and-type-is-best/)
