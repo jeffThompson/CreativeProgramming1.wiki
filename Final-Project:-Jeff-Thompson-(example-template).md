@@ -31,3 +31,7 @@ Optional: if there's anything else that you want to include that doesn't fit int
 Here are some great examples of project documentation. Especially for those of you that are art students, having excellent documentation is an important way to showcase the work you've done, and can lead to other opportunities.
 
 * A great mix of inspiration, process, and final result from Nervous System: [https://n-e-r-v-o-u-s.com/blog/?p=7821](https://n-e-r-v-o-u-s.com/blog/?p=7821)  
+
+And some from former students:  
+* [Max Rizzuto](https://github.com/jeffThompson/CreativeProgramming1/wiki/Final-Project:-Max-Rizzuto)   
+* [Danielle McPhatter](https://github.com/jeffThompson/CreativeProgramming1/wiki/Final-Project:-Danielle-McPhatter)  
