@@ -1,5 +1,13 @@
-*This template is how you should format your final project proposals. You can copy/paste this into your own Wiki page (feel free to rename the section headers if you want), but be sure to remove this line.* 😊
+## BRAINSTORM
+- Projecting on to a person
+- Projecting through layers of material
+- Reading people's faces and emotions
+- Put thoughts into people heads, like anxiety
+- Allow outside interaction through something like twitter
 
+Iterative + Modular: projection interactions, light interaction, material layers all can exist indepentally 
+
+## BRIEF DESCRIPTION
 This first section should include a brief description of your project: be concise but specific. What will it be, what will it look like/be made of, what is the output format? Think of this as the abstract to a paper, or an elevator pitch. A few sentences should be about right.
 
 ## DETAILED DESCRIPTION  
