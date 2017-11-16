@@ -3,6 +3,7 @@
 
 ## DETAILED DESCRIPTION  
 [potential outputs: 
+
 ----interactive Twitterbot adventure(text based adventure game, [-->go north] style thing)
 
 ----Twitter plays god(people tweet commands which alter an instance of this universe/ecosystem, the current state of the universe is tweeted in response [--> increase land temp x1] or [--> add Gray Wolf x7 in Dark Swamp] command variants change effect, ie [--> add Gray Wolf x7] would choose a random place to put the wolves, [--> add Gray Wolves in Dark Swamp] would add small random number of wolves.  Capitol letters imply specifics, while anything in lower case is general.  ie[--> add Gray Wolf x7 in swamp] 
