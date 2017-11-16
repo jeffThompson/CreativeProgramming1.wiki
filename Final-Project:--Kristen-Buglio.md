@@ -1,9 +1,11 @@
-*This template is how you should format your final project proposals. You can copy/paste this into your own Wiki page (feel free to rename the section headers if you want), but be sure to remove this line.* 😊
-
-This first section should include a brief description of your project: be concise but specific. What will it be, what will it look like/be made of, what is the output format? Think of this as the abstract to a paper, or an elevator pitch. A few sentences should be about right.
+# ECOENGINE
+[Create a living ecosystem using object oriented programming, then translate that universe into (potentially)multiple different output types.]
 
 ## DETAILED DESCRIPTION  
-A more detailed description of your project goes here. Try to paint a mental picture of your piece for us. Should be 1-3 paragraphs long.
+[potential outputs: 
+----interactive Twitterbot adventure(text based adventure game, [-->go north] style thing)
+----Twitter plays god(people tweet commands which alter an instance of this universe/ecosystem, the current state of the universe is tweeted in response [--> increase land temp x1] or [--> add Gray Wolf x7 in Dark Swamp] command variants change effect, ie [--> add Gray Wolf x7] would choose a random place to put the wolves, [--> add Gray Wolves in Dark Swamp] would add small random number of wolves.  Capitol letters imply specifics, while anything in lower case is general.  ie[--> add Gray Wolf x7 in swamp] 
+----Full narrative stories following a member of the ecosystem
 
 ## TECHNICAL NEEDS  
 Describe the technical pieces needed for your project. Be specific! What tools will you use (Processing, Python, the laser-cutter)? What things will you need to learn to do this project that you don't already know? What resources do you plan to use to learn those things?
