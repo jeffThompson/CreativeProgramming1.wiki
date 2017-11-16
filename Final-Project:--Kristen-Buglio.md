@@ -2,13 +2,13 @@
 [Create a living ecosystem using object oriented programming, then translate that universe into (potentially)multiple different output types.]
 
 ## DETAILED DESCRIPTION  
-[potential outputs: 
+[**potential outputs: **
 
 ----interactive Twitterbot adventure(text based adventure game, [-->go north] style thing)
 
 ----Twitter plays god(people tweet commands which alter an instance of this universe/ecosystem, the current state of the universe is tweeted in response [--> increase land temp x1] or [--> add Gray Wolf x7 in Dark Swamp] command variants change effect, ie [--> add Gray Wolf x7] would choose a random place to put the wolves, [--> add Gray Wolves in Dark Swamp] would add small random number of wolves.  Capitol letters imply specifics, while anything in lower case is general.  ie[--> add Gray Wolf x7 in swamp] 
 
-----Full narrative stories following a member of the ecosystem
+----Full narrative stories following a member of the ecosystem]
 
 ## TECHNICAL NEEDS  
 Describe the technical pieces needed for your project. Be specific! What tools will you use (Processing, Python, the laser-cutter)? What things will you need to learn to do this project that you don't already know? What resources do you plan to use to learn those things?
