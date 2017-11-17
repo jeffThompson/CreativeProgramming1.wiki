@@ -30,10 +30,10 @@ _choral field_, Emma McNally
 _field 12_, Emma McNally  
 
 ![](https://user-images.githubusercontent.com/31553156/32924378-56791bba-cb0a-11e7-8d77-430dec04572a.png)  
-_one of the single generated images from my Randomness project_  
+_one of the single generated images from my Randomness project_, Billie Haas  
 
 ![](https://user-images.githubusercontent.com/31553156/32924305-fcd78b28-cb09-11e7-93cb-405c3a388453.png)  
-_the completed composition of 25 generated images with warmth_  
+_the completed composition of 25 generated images with warmth_, Billie Haas   
  
 **Videos by Casey Reas:**  
 [_Process 10_](https://vimeo.com/50029538)  
