@@ -27,20 +27,19 @@ _in progress_, Emma McNally
 _choral field_, Emma McNally  
 
 ![](http://super-sensor.org/wp-content/uploads/2016/05/field-12.jpg)  
-_field 12_, Emma McNally   
+_field 12_, Emma McNally  
+
+![](https://user-images.githubusercontent.com/31553156/32924378-56791bba-cb0a-11e7-8d77-430dec04572a.png)  
+_one of the single generated images from my Randomness project_  
+
+![](https://user-images.githubusercontent.com/31553156/32924305-fcd78b28-cb09-11e7-93cb-405c3a388453.png)  
+_the completed composition of 25 generated images with warmth_  
  
-
-
 **Videos by Casey Reas:**  
 [_Process 10_](https://vimeo.com/50029538)  
 [_Image Phase (excerpt)](https://vimeo.com/174850824)  
 [_MicroImage (Software 1)_](https://vimeo.com/81527119)  
 [_Process 13_](https://vimeo.com/50031370)  
 
-
-
-
-  
-
 ## ANYTHING ELSE  
-will post images of my previous Random assignment under the inspo section once i figure out how to do so :) 
+not at the moment!
