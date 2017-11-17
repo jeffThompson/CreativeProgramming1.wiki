@@ -19,18 +19,24 @@ A list, in order:
 I have always been drawn to abstract works, particularly those with darker, unclear themes. What I appreciated about my Randomness project is that the finished collection of images looked as though they could have been painted or drawn, but certainly not coded. Further, I enjoy hopping between analog and digital means of creative production; I don't think we explore such a process enough. I often feel stuck behind a computer for many of my class assignments. With the freedom to take a skill from this course and run with it, I feel as though this would be a great opportunity to remove the computer from the process except for specific, minimal tasks including writing and running the code to generate images and using Illustrator to compose those images before later color editing the final photocopies. As a challenge for myself, I think it could be a beneficial process to relinquish pieces of control I so dearly hold onto in many of my artistic projects. And I miss making enormous outputs and displaying them on the wall. 
 
 ## INSPIRATION IMAGES  
-3 or more pics
-link to vids and other things
-maybe screenshots too
 
-Videos by Casey Reas:  
+![](https://i.pinimg.com/originals/59/3a/f3/593af32408a1fc9f5761e9da01950cc7.jpg)
+_in progress_, Emma McNally  
+
+![](http://super-sensor.org/wp-content/uploads/2016/05/choral-field-6.jpg)  
+_choral field_, Emma McNally  
+
+
+**Videos by Casey Reas:**  
 [_Process 10_](https://vimeo.com/50029538)  
 [_Image Phase (excerpt)](https://vimeo.com/174850824)  
 [_MicroImage (Software 1)_](https://vimeo.com/81527119)  
 [_Process 13_](https://vimeo.com/50031370)  
 
-_in progress_, Emma McNally  
-![](https://www.flickr.com/photos/emmamcnally/33435043306/in/photostream/)
+
+
+
+  
 
 ## ANYTHING ELSE  
 extra stuff
