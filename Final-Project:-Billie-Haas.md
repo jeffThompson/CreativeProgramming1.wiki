@@ -1,8 +1,7 @@
 _Analog_ will be a set of three finished prints whose original imagery will be rooted in randomness-oriented coding within Processing, but whose continued modifications will, for the most part, live outside of the computer. 
 
 ## DETAILED DESCRIPTION  
-The purpose of this project is to further explore the Randomness project I worked on earlier in the semester where I presented my images made in Processing by arranging them in illustrator and then printing them as a collection of visual work. Here, I will be creating a new code that uses the "random" function to create iterations upon iterations of abstract imagery. I want to use Adobe programs this time not to arrange them, but to merge a handful of those iterations into a single composition. Then, I will be implementing a process used in one of my past design classes here. After printing the final composition, I will photocopy the image, print it, and photocopy the photocopy. Essentially, I will be performing recursion outside the computer. Choosing three separate photocopies at varying states, they will go back into the computer, edited minimally for coloring purposes, printed once more blown up, and hung.
-
+The purpose of this project is to further explore the Randomness project I worked on earlier in the semester where I presented my images made in Processing by arranging them in illustrator and then printing them as a collection of visual work. Here, I will be creating a new code that uses the "random" function to create iterations upon iterations of abstract imagery. I want to use Adobe programs this time not to arrange them, but to merge a handful of those iterations into a single composition. Then, I will be implementing a process used in one of my past design classes here. After printing the final composition, I will photocopy the image, print it, and photocopy the photocopy. Essentially, I will be performing recursion outside the computer. Choosing three separate photocopies at varying states, they will go back into the computer, edited minimally for coloring purposes, printed once more blown up, and hung.  
 I do not know exactly how this will look. I do not want to enter the project having a specific visual plan to be followed from start to end. The most control I will have will be in the initial coding stages and work within Illustrator, but even then those images will be generated using randomized conditions. This project is about limiting control: I may have control of the tool I use, but ultimately I cannot control what the tools produce.  
 
 ## TECHNICAL NEEDS  
@@ -24,10 +23,14 @@ I have always been drawn to abstract works, particularly those with darker, uncl
 link to vids and other things
 maybe screenshots too
 
+Videos by Casey Reas:  
+[_Process 10_](https://vimeo.com/50029538)  
+[_Image Phase (excerpt)](https://vimeo.com/174850824)  
+[_MicroImage (Software 1)_](https://vimeo.com/81527119)  
+[_Process 13_](https://vimeo.com/50031370)  
 
-title of pic here for below
-
-![](put link to photo here)
+_in progress_, Emma McNally  
+![](https://www.flickr.com/photos/emmamcnally/33435043306/in/photostream/)
 
 ## ANYTHING ELSE  
 extra stuff
