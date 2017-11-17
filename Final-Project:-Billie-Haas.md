@@ -39,4 +39,4 @@ _choral field_, Emma McNally
   
 
 ## ANYTHING ELSE  
-extra stuff
+will post images of my previous Random assignment under the inspo section once i figure out how to do so :) 
