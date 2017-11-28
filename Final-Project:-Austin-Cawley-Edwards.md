@@ -8,6 +8,14 @@ The projection will mostly be on the wall behind the person but should be mapped
 
 If there is time, the remote audience will be able to view and change the visual projection through a live streaming service. Both the individual comments, likes, etc. and the mass of viewers will affect the visual output.
 
+### Steps:
+1. Basic visuals
+1. Interaction through webcam  
+1. Projection mapping
+1. Live Streaming broadcasting
+1. Live Streaming interation
+
+
 ## TECHNICAL NEEDS  
 I will use either Processing or P5.js for the visual output and a computer vision library like OpenCV to run the interactions.
 
@@ -22,22 +30,26 @@ I think interactive installations are the most fun to go see and can still maint
 
 ## INSPIRATION IMAGES  
 
-![Zach Lieberman's interactive pieces](http://thesystemis.com/projects/mesa-di-voce/)
+[Zach Lieberman's interactive pieces](http://thesystemis.com/projects/mesa-di-voce/)  
+![](http://thesystemis.com/core/wp-content/uploads/2010/07/messa_jaapsolo_hud_1782.jpg)  
 
-A calibration screen for film production.
+[Light Projection Installation](https://vimeo.com/123837190)
 
-![](http://karmaka.de/wp-content/uploads/2015/08/Meteorite-found-in-Antarctica.jpg)
+### VJing  
+While I'm not too into VJing as a concept, the projections are cool.  
 
-Measuring a meteorite in Antarctica.
+![](https://static.wixstatic.com/media/c73549_2656de73b9e04a76aa38b5793769e296.png/v1/fill/w_979,h_495,al_c,usm_0.66_1.00_0.01/c73549_2656de73b9e04a76aa38b5793769e296.png)  
+![](https://static.wixstatic.com/media/c73549_af96eedc094c4e7d9f6b6fe1635d7a1b.jpg/v1/fill/w_979,h_495,al_c,q_85,usm_0.66_1.00_0.01/c73549_af96eedc094c4e7d9f6b6fe1635d7a1b.webp)    
+
+
+### Printing
+[Nicole He's Art Assignment Printer](http://the-best-art.computer/)  
+![](http://78.media.tumblr.com/5981abaa4a623b0878c5975ce057a946/tumblr_inline_opducciAqq1uirx4s_1280.jpg)  
+
+### Anxiety
+Clem Crosby's paintings:  
+![](https://apollo.imgix.net/content/uploads/2015/11/Crosby_My-my-shivers_2015_H7565_300dpi.jpg?auto=compress,enhance,format&crop=faces,entropy,edges&fit=crop&w=800&h=615)
 
 ## ANYTHING ELSE  
-Optional: if there's anything else that you want to include that doesn't fit into a category above, list it here. Otherwise, just delete this section.
-
-## EXAMPLES  
-Here are some great examples of project documentation. Especially for those of you that are art students, having excellent documentation is an important way to showcase the work you've done, and can lead to other opportunities.
-
-* A great mix of inspiration, process, and final result from Nervous System: [https://n-e-r-v-o-u-s.com/blog/?p=7821](https://n-e-r-v-o-u-s.com/blog/?p=7821)  
-
-And some from former students:  
-* [Max Rizzuto](https://github.com/jeffThompson/CreativeProgramming1/wiki/Final-Project:-Max-Rizzuto)   
-* [Danielle McPhatter](https://github.com/jeffThompson/CreativeProgramming1/wiki/Final-Project:-Danielle-McPhatter)  
+From the Stupid Hackathon, no tech involved, but I love the idea of projecting through something like this.  
+[Layers of Things](https://vimeo.com/205994659)
