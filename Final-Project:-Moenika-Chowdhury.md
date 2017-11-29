@@ -16,15 +16,14 @@ Describe the technical pieces needed for your project. Be specific! What tools w
 As a musician I am always looking for ways to be inspired, and I find that art truly inspires the music that I write, which is why I want to take a song and see how it would paint a picture, or in my case code a piece of art. I also am very interested in data visualization, because data comes in many forms and can be described and experienced in so many ways. It is very intriguing, and I want to learn how to utilize it more in my projects. 
 
 # INSPIRATION IMAGES
+![](https://i.imgur.com/EJ8Ncfd.png)
+Processing Audio Visualizer ([VIDEO](https://www.youtube.com/watch?v=b6wvse7SURw))
 
-![](file:///Users/class2018/Desktop/Screen%20Shot%202017-11-29%20at%202.21.57%20PM.png)
+![](https://i.imgur.com/bgaPYuy.png)
+![](https://i.imgur.com/MSaQ0dw.png)
+Spectrum Visualizer ([VIDEO](https://www.youtube.com/watch?v=VDDnnVfy8nw))
 
-ANYTHING ELSE
+![](https://i.imgur.com/OrB5K19.png)
+![](https://i.imgur.com/TauWZui.png)
 
-Optional: if there's anything else that you want to include that doesn't fit into a category above, list it here. Otherwise, just delete this section.
-
-EXAMPLES
-
-Here are some great examples of project documentation. Especially for those of you that are art students, having excellent documentation is an important way to showcase the work you've done, and can lead to other opportunities.
-
-A great mix of inspiration, process, and final result from Nervous System: https://n-e-r-v-o-u-s.com/blog/?p=7821
+Clair de Lune Midi Visualization ([VIDEO](https://www.youtube.com/watch?v=pe8oU4JPNeU))
