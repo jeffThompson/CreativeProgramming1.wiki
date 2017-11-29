@@ -2,14 +2,24 @@
 [This program simulates the interactions of the pieces within a simple environment using object oriented programming.  The purpose of this engine is to create a foundation which can be built off of to create programs with a wide range of possible user experiences, be it education, games, novel writing software, graphical art, etc.  As such, the project goal is to include at least one such sample frame to show some of it's capabilities.]
 
 ## DETAILED DESCRIPTION  
-[**potential outputs: **
+ This program writes to the console with each interaction made followed by the updated state of the environment at the end of each dial which signifies an instance of time past in the current environment, and updates the idle state of the environment and implements any outside changes enacted to it(IE by the user)
+The purpose of this engine is to create a foundation which can be built off of to create programs with a wide range of possible user experiences, be it education, games, novel writing software, graphical art, etc.
+The sample implementation planned is a twitter-bot based experience called "twitter Plays God" in which any user who tweets at the bot using a given language of commands will effect the state of an instance of this environment.
+This project is written in java.
+[Sample Frame: "Twitter Plays God"
 
 ----Twitter plays god(people tweet commands which alter an instance of this universe/ecosystem, the current state of the universe is tweeted in response [--> increase land temp x1] or [--> add Gray Wolf x7 in Dark Swamp] command variants change effect, ie [--> add Gray Wolf x7] would choose a random place to put the wolves, [--> add Gray Wolves in Dark Swamp] would add small random number of wolves.  Capitol letters imply specifics, while anything in lower case is general.  ie[--> add Gray Wolf x7 in swamp] 
+
+**Process**
+* Research
+* Structural Design
+* Programming Skeleton
+* 
 
 ## TECHNICAL NEEDS  
 1. Java programming language
 2. Java twitter library
-
+3. Twitter
 
 ## WHY?  
 Why do you want to make this project? Why is it exciting to you? Again, be specific!
