@@ -1,32 +1,23 @@
-This template is how you should format your final project proposals. You can copy/paste this into your own Wiki page (feel free to rename the section headers if you want), but be sure to remove this line. 😊
+# BRIEF DESCRIPTION
+I aim to incorporate MIDI data into Processing to create MIDI data visualization, adding another dimension/medium to listening to music. Each piece of music is unique, and none are exactly the same, therefore each midi file will produce a unique visual. Individualism in music is very inspiring, and has the ability to spark creativity in many mediums.  
 
-This first section should include a brief description of your project: be concise but specific. What will it be, what will it look like/be made of, what is the output format? Think of this as the abstract to a paper, or an elevator pitch. A few sentences should be about right.
+# DETAILED DESCRIPTION
+I intend on using the plug in MidiBus to take in MIDI data and then assign each note to a different color/opacity, and have it be interactive, allowing the user to upload any midi file to visualize. In the end I hope to have multiple prints of different songs, or 3D prints, determined by the style of picture, and if I decide to make it 3D, to display different emotions of songs and different ways of visualizing the data. I aim to do this over the course of a few weeks with different code libraries and resources from midi-bus. I will be choosing 5 songs, with completely different genres of data. I am curious to see if the way music is written changes the way it is visualized. I will be taking in variables such a midi note/pitch, note-on, note-off, and duration. I also want to incorporate the use of a midi keyboard, to visualize while you compose. 
 
-DETAILED DESCRIPTION
-
-A more detailed description of your project goes here. Try to paint a mental picture of your piece for us. Should be 1-3 paragraphs long.
-
-TECHNICAL NEEDS
+# TECHNICAL NEEDS
 
 Describe the technical pieces needed for your project. Be specific! What tools will you use (Processing, Python, the laser-cutter)? What things will you need to learn to do this project that you don't already know? What resources do you plan to use to learn those things?
+1. Processing
+2. MIDIbus plugin: To learn this I am using tutorials on Vimeo. I am also referencing their source code on [Github](https://github.com/sparks/themidibus). 
+3. Midi controller (possibly)
 
-WHY?
+# WHY?
 
-Why do you want to make this project? Why is it exciting to you? Again, be specific!
+As a musician I am always looking for ways to be inspired, and I find that art truly inspires the music that I write, which is why I want to take a song and see how it would paint a picture, or in my case code a piece of art. I also am very interested in data visualization, because data comes in many forms and can be described and experienced in so many ways. It is very intriguing, and I want to learn how to utilize it more in my projects. 
 
-INSPIRATION IMAGES
+# INSPIRATION IMAGES
 
-Find three or more images that inspire your project, and include them here. These can be artworks we looked at in class, other things you've found, historical images, even non-art things that you just think are visually or conceptually relevant to your project. Be sure to include a short description of each, and if possible, how it relates to your project.
-
-You can also link to videos and interactive projects, and optionally include a screenshot here so we can quickly see it.
-
-
-
-A calibration screen for film production.
-
-
-
-Measuring a meteorite in Antarctica.
+![](file:///Users/class2018/Desktop/Screen%20Shot%202017-11-29%20at%202.21.57%20PM.png)
 
 ANYTHING ELSE
 
