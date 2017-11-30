@@ -1,4 +1,4 @@
-`**BRIEF DESCRIPTION**`
+**BRIEF DESCRIPTION**
 
 For my final project I plan on designing and programming several different "masks" based on the bounds of my face. I would like to personally design 2-3 and then have one be generated using the randomness function in Processing.
 
