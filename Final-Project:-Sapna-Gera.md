@@ -13,7 +13,7 @@ If possible, I would also like to incorporate random moving patterns that fill t
 3. Video library
 4. Kinect/Camera/Computer camera
 
-I will need to learn a little bit about computer vision and how to use the opencv library to detect a body in the camera. I will also need to figure out how to use the Kinect and how to get it to communicate with my Processing sketch. 
+I will need to learn a little bit about computer vision and how to use the opencv library to detect a body in the camera, as well as track it. I will also need to figure out how to use the Kinect and how to get it to communicate with my Processing sketch. 
 
 ## WHY?
 
