@@ -1,43 +1,47 @@
-This template is how you should format your final project proposals. You can copy/paste this into your own Wiki page (feel free to rename the section headers if you want), but be sure to remove this line. 😊
-
-This first section should include a brief description of your project: be concise but specific. What will it be, what will it look like/be made of, what is the output format? Think of this as the abstract to a paper, or an elevator pitch. A few sentences should be about right.
+(This project that doesn't have a name yet) is a visual representation of a variation of Perlin Noise that is based on live user interaction through a motion detector. The curves of the field form and flow around the contour of the body, allowing the user to control the motion and direction of the flow. Each user will have a unique experience based on their movements and their energy. 
 
 ## DETAILED DESCRIPTION
 
-A more detailed description of your project goes here. Try to paint a mental picture of your piece for us. Should be 1-3 paragraphs long.
+I imagine this being projected on a REALLY BIG screen/wall in a dark room, with a camera set up behind the user filming the performance.
+The flow will change colors, speed, and direction based on the users movements. If the user is still, the flow is calm around the body. If the user moves, the flow reacts and moves based on speed and direction. In the end, I hope to have a video documentation of both the processing sketch and the users experience with it.
+If possible, I would also like to incorporate random moving patterns that fill the form of the figure so it is not just a blank space. I hope to do this using blob detection and tracking.  
 
 ## TECHNICAL NEEDS
 
-Describe the technical pieces needed for your project. Be specific! What tools will you use (Processing, Python, the laser-cutter)? What things will you need to learn to do this project that you don't already know? What resources do you plan to use to learn those things?
+1. Processing
+2. opencv library ( https://github.com/atduskgreg/opencv-processing )
+3. Video library
+4. Kinect/Camera/Computer camera
+
+I will need to learn a little bit about computer vision and how to use the opencv library to detect a body in the camera. I will also need to figure out how to use the Kinect and how to get it to communicate with my Processing sketch. 
 
 ## WHY?
 
-Why do you want to make this project? Why is it exciting to you? Again, be specific!
+I have always been inspired by the movement and curves of the body, especially in dance. I want to create an interactive space where the user can dance and explore their own curves, or in contrast, watch the flow move around them and meditate. I am interested in user experience design and am excited to see how different people interact with this piece.   
 
 ## INSPIRATION IMAGES
 
-Find three or more images that inspire your project, and include them here. These can be artworks we looked at in class, other things you've found, historical images, even non-art things that you just think are visually or conceptually relevant to your project. Be sure to include a short description of each, and if possible, how it relates to your project.
+![](https://flashyprogramming.files.wordpress.com/2009/12/perlin0192.png)
+![](https://flashyprogramming.files.wordpress.com/2009/12/perlin14125.png)
+![](https://flashyprogramming.files.wordpress.com/2009/12/perlin5701.png)
 
-You can also link to videos and interactive projects, and optionally include a screenshot here so we can quickly see it.
+Visual representations of Perlin Noise using Processing.
+(https://www.openprocessing.org/sketch/6707)
 
+***
+![](https://i.pinimg.com/originals/35/ba/de/35bade8ecf3e6d5508ad50957553d134.png)
+![](https://i.pinimg.com/originals/33/1f/f7/331ff7ab5b9b0ea05b94077ab1d6aaa3.png)
+![](https://i.pinimg.com/originals/06/92/08/0692087d77dfaf98d834dec40213efaa.png)
 
+Interactive wall art using Processing.
+(https://www.youtube.com/watch?v=nOZwFDYfjjg)
 
-A calibration screen for film production.
+***
+![](https://i.pinimg.com/originals/23/ec/71/23ec710bd8afcca4f21892e37dbb9af6.png)
 
-
-
-Measuring a meteorite in Antarctica.
+Using the Kinect as a motion sensor. 
+(https://www.youtube.com/watch?v=xw-7R1tRvdM)
 
 ## ANYTHING ELSE
 
-Optional: if there's anything else that you want to include that doesn't fit into a category above, list it here. Otherwise, just delete this section.
-
-## EXAMPLES
-
-Here are some great examples of project documentation. Especially for those of you that are art students, having excellent documentation is an important way to showcase the work you've done, and can lead to other opportunities.
-
-A great mix of inspiration, process, and final result from Nervous System: https://n-e-r-v-o-u-s.com/blog/?p=7821
-And some from former students:
-
-Max Rizzuto
-Danielle McPhatter
+Nothing yet! 
