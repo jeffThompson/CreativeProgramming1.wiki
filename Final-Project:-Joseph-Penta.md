@@ -3,12 +3,13 @@ Using computer coding programs, a genome sequence will be randomly generated. Th
 ## DETAILED DESCRIPTION  
 ### Stage 1: 
 Three variables will be set in Processing to assign a sequence of Codon Nucleic Acid residues: Adenine(A), Guanine(G), Uracil(U), and Cytosine(C). This program will write a random dummy genome to test further stages. This genome will be written to a text or pdf format file, to create a library for a Python code. Another possibility is to have the same Processing code translate the amino acid described by the 3-codon structure, and record the single-letter abbreviation to a text or pdf format file. This sequence could create words using 21 of the 26 letters of the alphabet, and "stop" sequences as 'spaces,' in order to write words, sentences, or maybe paragraphs.
-Note:There is a library in UMDNJ/Rutgers-Piscataway dedicated to the record keeping of genomes from known proteins. These sequences could also server as templates for a python program that read codons and translated peptides.
+
+Note: There is a library in UMDNJ/Rutgers-Piscataway dedicated to the record keeping of genomes from known proteins. These sequences could also server as templates for a python program that read codons and translated peptides.
 
 ### Stage 2: 
 Once the single-letter abbreviations are written there are multiple ways to refined them further. 
-_A processing program to draw the chain of peptides from a library of shapes based on the functional residues.
-_A python program could read and spell-check the words to form a semi-coherent English phrase or poem. It most likely won't make any grammatical sense.
+* A processing program to draw the chain of peptides from a library of shapes based on the functional residues.
+* A python program could read and spell-check the words to form a semi-coherent English phrase or poem. It most likely won't make any grammatical sense.
 
 ## TECHNICAL NEEDS  
 This project will use processing and possibly python to write the random sequences of peptides and nucleotides. Processing can be used to draw the Lewis-structures of the amino acids that form. Python can be used to record, read, and write language that is translated. A piece of coding that I would need to learn is if Python could use logical operators to 'spell-check' and correct words that are produced.
@@ -35,3 +36,5 @@ A chart that includes a 21st Amino Acid: Selenocysteine(U) as well as the bondin
 ![](http://db-mml.sjtu.edu.cn/SecReT6/images/fna_format.gif) 
 
 The genome for a species of E.Coli bacteria.
+
+Note: Life isn't perfect and the code herein. may not always translate to amino acids. A majority of human genes do not code for known proteins.
