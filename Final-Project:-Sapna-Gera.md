@@ -2,7 +2,7 @@
 
 ## DETAILED DESCRIPTION
 
-I imagine this being projected on a REALLY BIG screen/wall in a dark room, with a camera set up behind the user filming the performance.
+I imagine this being displayed on a REALLY BIG screen/wall in a dark room, with a camera set up behind the user filming the performance.
 The flow will change colors, speed, and direction based on the users movements. If the user is still, the flow is calm around the body. If the user moves, the flow reacts and moves based on speed and direction. In the end, I hope to have a video documentation of both the processing sketch and the users experience with it.
 If possible, I would also like to incorporate random moving patterns that fill the form of the figure so it is not just a blank space. I hope to do this using blob detection and tracking.  
 
