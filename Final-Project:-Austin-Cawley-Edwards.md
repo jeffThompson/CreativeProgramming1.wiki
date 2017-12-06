@@ -50,6 +50,23 @@ While I'm not too into VJing as a concept, the projections are cool.
 Clem Crosby's paintings:  
 ![](https://apollo.imgix.net/content/uploads/2015/11/Crosby_My-my-shivers_2015_H7565_300dpi.jpg?auto=compress,enhance,format&crop=faces,entropy,edges&fit=crop&w=800&h=615)
 
+### Visuals
+#### Oskar Fischinger
+https://www.google.com/logos/doodles/2017/fischinger/fischinger17.9.html?hl=en
+
+An Optical Poem:  
+https://youtu.be/they7m6YePo?t=1m20s  
+The small circles in motion at 5:23 are great. They move in pairs against a solid background, seemingly independently existant, but are alike to every other pair of circles on the page. 
+
+
+
+#### Walther Ruttmann
+https://youtu.be/aHZdDmYFZN0?t=22s
+
+#### Len Lye - "Rainbow Dance"
+https://www.youtube.com/watch?v=AHN9IHGQxk8  
+
+
 ## ANYTHING ELSE  
 From the Stupid Hackathon, no tech involved, but I love the idea of projecting through something like this.  
 [Layers of Things](https://vimeo.com/205994659)
