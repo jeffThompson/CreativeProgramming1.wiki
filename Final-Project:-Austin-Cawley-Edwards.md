@@ -74,6 +74,9 @@ https://www.youtube.com/watch?v=AHN9IHGQxk8
 Len Lye does a little more than I'd like but the backgrounds are usually too jarring. Around 0:10, though, it really works with the abstract circles in the background and hashed-like lines on the silhouette.  
 ![Rainbow Dance](https://i.imgur.com/gRWgoXU.png)
 
+#### More Zach Lieberman
+https://scontent-lga3-1.cdninstagram.com/vp/2d611d74087d08522abe9f77d9568f51/5A2AE121/t50.2886-16/24842659_1844823189136873_1256855057425498112_n.mp4  
+For the floor, I want something a little noisier than this, but I like the moving circles a lot.
 
 ## ANYTHING ELSE  
 From the Stupid Hackathon, no tech involved, but I love the idea of projecting through something like this.  
