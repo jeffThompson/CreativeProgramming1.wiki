@@ -56,15 +56,20 @@ https://www.google.com/logos/doodles/2017/fischinger/fischinger17.9.html?hl=en
 
 An Optical Poem:  
 https://youtu.be/they7m6YePo?t=1m20s  
-The small circles in motion at 5:23 are great. They move in pairs against a solid background, seemingly independently existant, but are alike to every other pair of circles on the page. 
-
+The small circles in motion at 5:23 are great. They move in pairs against a solid background, seemingly independently existent, but are alike to every other pair of circles on the page.   
+![An Optical Poem](https://i.imgur.com/CsyOwuV.png)
 
 
 #### Walther Ruttmann
 https://youtu.be/aHZdDmYFZN0?t=22s
+Ruttmann is much simpler than Fischinger, which I should probably try for as well as there will be a lot going on. 
+![Walther Ruttmann](https://i.imgur.com/l2h2SWi.png)
+
 
 #### Len Lye - "Rainbow Dance"
 https://www.youtube.com/watch?v=AHN9IHGQxk8  
+Len Lye does a little more than I'd like but the backgrounds are usually too jarring. Around 0:10, though, it really works with the abstract circles in the background and hashed-like lines on the silhouette.  
+![Rainbow Dance](https://i.imgur.com/gRWgoXU.png)
 
 
 ## ANYTHING ELSE  
