@@ -1,5 +1,7 @@
 ## BRIEF DESCRIPTION
-This project will be a projection installation that will be a collaborative effort between the individual present, the unseen remote audience, and the computer. Almost like a performance, each role will have distinct influence over the visual projection. This will all happen live and will take time to understand each role's impact.
+This project will be a projection installation that will be a collaborative effort between the individual present, the unseen remote audience, and the computer. Almost like a performance, each role will have distinct influence over the visual projection. This will all happen live and will take time to understand each role's impact. 
+
+There will be one projector, with one person between it and a wall. The projector will map two animations, one onto the floor and one onto the wall. The floor animation will be muted in color, may contain some text positioned to be read by the person, and generally full of noise. The wall animation will be brighter, with more motion and geometric shapes. 
 
 ## DETAILED DESCRIPTION  
 The space will consist of one projector, a computer with a webcam, and a wall. The projector and the computer's webcam should be facing the wall but the screen should be off. One person will be projected onto, standing between the computer and the wall, and will interact through movement and facial features, if possible. They will receive visual feedback and if I have the budget and time, a small printout, which would come from a thermo-printer positioned right in front of the individual. There should be enough space behind the computer / projector for a live physical audience to stand.
@@ -13,7 +15,8 @@ If there is time, the remote audience will be able to view and change the visual
 1. Interaction through webcam  
 1. Projection mapping
 1. Live Streaming broadcasting
-1. Live Streaming interation
+1. Live Streaming interaction
+1. Fine visuals
 
 
 ## TECHNICAL NEEDS  
