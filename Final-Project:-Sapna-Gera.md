@@ -42,6 +42,11 @@ Interactive wall art using Processing.
 Using the Kinect as a motion sensor. 
 (https://www.youtube.com/watch?v=xw-7R1tRvdM)
 
+***
+![](https://www.pinterest.com/pin/346214290097563057/)
+![](https://www.pinterest.com/pin/346214290097563039/)
+![](https://www.pinterest.com/pin/346214290097563036/)
+Some color inspirations
 ## ANYTHING ELSE
 
 Nothing yet! 
