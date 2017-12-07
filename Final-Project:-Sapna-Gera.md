@@ -43,9 +43,10 @@ Using the Kinect as a motion sensor.
 (https://www.youtube.com/watch?v=xw-7R1tRvdM)
 
 ***
-![](https://www.pinterest.com/pin/346214290097563057/)
-![](https://www.pinterest.com/pin/346214290097563039/)
-![](https://www.pinterest.com/pin/346214290097563036/)
+![](https://i.pinimg.com/564x/89/66/3e/89663e91e4410412e312c33fb738c6ff.jpg)
+![](https://i.pinimg.com/564x/28/64/bd/2864bdd0dd622db4a63af665752879b2.jpg)
+![](https://i.pinimg.com/564x/e9/2b/bd/e92bbd50daad0d87baaf668f4f7e49e1.jpg)
+
 Some color inspirations
 ## ANYTHING ELSE
 
