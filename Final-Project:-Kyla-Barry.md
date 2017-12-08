@@ -2,54 +2,35 @@
 
 ***
 
-This first section should include a brief description of your project: be concise but specific. What will it be, what will it look like/be made of, what is the output format? Think of this as the abstract to a paper, or an elevator pitch. A few sentences should be about right.
+My project will be based off of the idea of how simple ideas make complex patterns. I will use rectangles, circles, and various polygons to generate different gifs that will all play on a loop. I want these gifs to be symbolic of nature and the different patterns that can be found within the world.
+
 
 ### DETAILED DESCRIPTION
 ***
 
 
-A more detailed description of your project goes here. Try to paint a mental picture of your piece for us. Should be 1-3 paragraphs long.
+I image squares forming the Fibonacci numbers image. The main difference though is that I want the squares to move around the center of the page. Rotating in a circle. I want the squares to eventually all line up and form never ending squares. I plan to map the color so as it rotates around it will change color. 
+
+Ideally the concept for this will be a loose representation of nature. I want to include colors found in the world and experiment with different shapes as well. I want to do a experiment with circles and different polygons. I think it could be very interesting with different stroke weights on different shapes and have them alternate. 
 
 ### TECHNICAL NEEDS
 ***
 
 
-Describe the technical pieces needed for your project. Be specific! What tools will you use (Processing, Python, the laser-cutter)? What things will you need to learn to do this project that you don't already know? What resources do you plan to use to learn those things?
+
+Processing will be a big part of  my project as that is where I will be generating all of my images.
+
+Most of my project will be building off of previously leanred material in the class, and creating interesting images from simple shapes. 
 
 ### WHY?
 ***
 
 
-Why do you want to make this project? Why is it exciting to you? Again, be specific!
+I love are that is made of simple objects that when used together creates such a unique outcome. There is so many possibilities that I can do with this project, and I love that flexibility in choosing what I think looks the most pleasing. 
 
 ### INSPIRATION IMAGES
 ***
+![](http://2ff8n03drmib1b12373aauek-wpengine.netdna-ssl.com/assets/images/Art/Fibronacci/fibonacciSpiralALOE.jpg)
+![](http://2ff8n03drmib1b12373aauek-wpengine.netdna-ssl.com/assets/images/Art/Fibronacci/nautilus%20shell.jpg)
 
-
-Find three or more images that inspire your project, and include them here. These can be artworks we looked at in class, other things you've found, historical images, even non-art things that you just think are visually or conceptually relevant to your project. Be sure to include a short description of each, and if possible, how it relates to your project.
-
-You can also link to videos and interactive projects, and optionally include a screenshot here so we can quickly see it.
-
-
-
-A calibration screen for film production.
-
-
-
-Measuring a meteorite in Antarctica.
-
-### ANYTHING ELSE
-***
-
-
-Optional: if there's anything else that you want to include that doesn't fit into a category above, list it here. Otherwise, just delete this section.
-
-EXAMPLES
-
-Here are some great examples of project documentation. Especially for those of you that are art students, having excellent documentation is an important way to showcase the work you've done, and can lead to other opportunities.
-
-A great mix of inspiration, process, and final result from Nervous System: https://n-e-r-v-o-u-s.com/blog/?p=7821
-And some from former students:
-
-Max Rizzuto
-Danielle McPhatter
+[Fibonacci Nature](https://www.youtube.com/watch?v=nt2OlMAJj6o)
