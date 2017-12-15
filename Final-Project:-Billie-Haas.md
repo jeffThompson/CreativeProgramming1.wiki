@@ -87,3 +87,5 @@ _the completed composition of 25 generated images with warmth_, Billie Haas
 
 ## ANYTHING ELSE  
 i think i accidentally made a Rorschach test without realizing (ツ)_/¯
+...
+and to answer your question: i see a horse, or a donkey
