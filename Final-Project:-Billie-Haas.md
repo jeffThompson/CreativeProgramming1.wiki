@@ -27,7 +27,7 @@ I have always been drawn to abstract works, particularly those with darker, uncl
 ## _ANALOG_  
 ![](https://user-images.githubusercontent.com/31553156/34029732-fd753d20-e137-11e7-84e9-e02f93698a71.png)
 
-## THE PROCESS OF _ANALOG_ (raw images) 
+## THE PROCESS OF _ANALOG_ 
 
 ![](https://user-images.githubusercontent.com/31553156/34030514-6928a748-e13b-11e7-8d82-24f20ce338a0.png)
 _blobs spit out of processing_
