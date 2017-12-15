@@ -47,6 +47,20 @@ _making the final composition for print_
 ![](https://user-images.githubusercontent.com/31553156/34030744-3cdc1962-e13c-11e7-94de-b784b83d9d1c.png)
 _five steps with conte crayons_
 
+![](https://user-images.githubusercontent.com/31553156/34030044-5c3d98c4-e139-11e7-83cb-b454d118ee2a.jpg)
+_step 1_
+
+![](https://user-images.githubusercontent.com/31553156/34030047-5d39af10-e139-11e7-932f-bba90ddbff34.jpg)
+_step 2_
+
+![](https://user-images.githubusercontent.com/31553156/34030051-5e856fda-e139-11e7-9c61-bb2b123573b5.jpg)
+_step 3_
+
+![](https://user-images.githubusercontent.com/31553156/34030053-5f7a2c3c-e139-11e7-9159-1301ce49c585.jpg)
+_step 4_
+
+![](https://user-images.githubusercontent.com/31553156/34030054-607be4ae-e139-11e7-95cf-bd52ba2c3ca3.jpg)
+_step 5_
 
 ## INSPIRATION IMAGES  
 
