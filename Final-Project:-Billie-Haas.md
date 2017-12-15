@@ -72,4 +72,4 @@ _the completed composition of 25 generated images with warmth_, Billie Haas
 [_Process 13_](https://vimeo.com/50031370)  
 
 ## ANYTHING ELSE  
-i think i accidentally made a Rorschach test without realizing (╯°□°）╯
+i think i accidentally made a Rorschach test without realizing ¯\_(ツ)_/¯
