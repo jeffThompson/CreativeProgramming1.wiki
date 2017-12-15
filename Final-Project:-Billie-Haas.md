@@ -21,7 +21,7 @@ A list, in order:
 - camera
 - Photoshop
 
-## WHY?  
+## WHY  
 I have always been drawn to abstract works, particularly those with darker, unclear themes. What I appreciated about my Randomness project is that the finished collection of images looked as though they could have been painted or drawn, but certainly not coded. Further, I enjoy hopping between analog and digital means of creative production; I don't think we explore such a process enough. I often feel stuck behind a computer for many of my class assignments. With the freedom to take a skill from this course and run with it, I feel as though this was a great opportunity to remove the computer from the process except for specific, minimal tasks including writing and running the code to generate images, using Illustrator to compose those images twice over, and handling minimal final editing with Photoshop. As a challenge for myself, I thought it  beneficial to relinquish pieces of control I so dearly hold onto in many of my artistic projects. Further, I wanted to marry code, print material, and fine art tools through an almost addictive and compelling cycle of layering, where the final product reads like a milestone, but not a destination.
 
 ## _ANALOG_  
