@@ -1,8 +1,9 @@
-_Analog_ will be a set of three finished prints whose original imagery will be rooted in randomness-oriented coding within Processing, but whose continued modifications will, for the most part, live outside of the computer. 
+_Analog_ is a fine art print whose original imagery rooted in randomness-oriented coding within Processing, but whose continued layering of modifications, for the most part, live outside of the computer. 
 
 ## DETAILED DESCRIPTION  
-The purpose of this project is to further explore the Randomness project I worked on earlier in the semester where I presented my images made in Processing by arranging them in illustrator and then printing them as a collection of visual work. Here, I will be creating a new code that uses the "random" function to create iterations upon iterations of abstract imagery. I want to use Adobe programs this time not to arrange them, but to merge a handful of those iterations into a single composition. Then, I will be implementing a process used in one of my past design classes here. After printing the final composition, I will photocopy the image, print it, and photocopy the photocopy. Essentially, I will be performing recursion outside the computer. Choosing three separate photocopies at varying states, they will go back into the computer, edited minimally for coloring purposes, printed once more blown up, and hung.  
-I do not know exactly how this will look. I do not want to enter the project having a specific visual plan to be followed from start to end. The most control I will have will be in the initial coding stages and work within Illustrator, but even then those images will be generated using randomized conditions. This project is about limiting control: I may have control of the tool I use, but ultimately I cannot control what the tools produce.  
+The purpose of this project was to further explore the Randomness project I worked on earlier in the semester where I presented images made in Processing by arranging them in illustrator and then printing them as a collection of visual work. Here, I created a similar but new code that uses the "random" function to create iterations upon iterations of abstract imagery. I used Adobe Illustrator this time not to arrange them, but to merge a handful of those iterations into a single composition. Then, I implemented a process used in one of my past design classes here: recursion. After printing the final composition, I photocopied the image, printed it, and photocopied the photocopy. (Essentially, I performed recursion outside the computer). I repeated this process 60 times, probably inciting quite a bit of curiosity in the students watching me as I obsessively shuffled these prints and copies in and out of the library's second floor printer. Choosing a few separate photocopies at varying states of build-up, I scanned them back into the computer. Back to Illustrator I go. I created another new composition with those selected photocopy scans, and as before, sent it to the printer (at trusty ol' FedEx). At home, I grabbed my art box, and headed to the dining room table. I tested graphite, charcoal, and conte crayons through different gestures and pressures until I found a combination and set of layering steps to produce the finished work below.
+
+I did not want to enter the project having a specific visual plan to be followed from start to end. The most control I had really was in the initial coding stages and work within Illustrator, but even then those images were generated using randomized conditions. This project was about limiting control: I may have control of the tool I use, but ultimately I cannot control what the tools produce. Schmutz on the library scanner and rogue conte crayon dust were integral parts of the process I did not simply accept, but welcomed.
 
 ## TECHNICAL NEEDS  
 A list, in order:
@@ -10,13 +11,19 @@ A list, in order:
 - Illustrator
 - printer
 - photocopier
-- printer
+- the above two items in a cycle
+- scanner
 - Illustrator
-- printer that prints large images
-- pins & a hammer, or painter's tape
+- smooth drawing paper
+- printer
+- graphite pencils vs. charcoal sticks and pencils vs. conte crayons
+- (conte crayons won)
+- camera
 
 ## WHY?  
-I have always been drawn to abstract works, particularly those with darker, unclear themes. What I appreciated about my Randomness project is that the finished collection of images looked as though they could have been painted or drawn, but certainly not coded. Further, I enjoy hopping between analog and digital means of creative production; I don't think we explore such a process enough. I often feel stuck behind a computer for many of my class assignments. With the freedom to take a skill from this course and run with it, I feel as though this would be a great opportunity to remove the computer from the process except for specific, minimal tasks including writing and running the code to generate images and using Illustrator to compose those images before later color editing the final photocopies. As a challenge for myself, I think it could be a beneficial process to relinquish pieces of control I so dearly hold onto in many of my artistic projects. And I miss making enormous outputs and displaying them on the wall. 
+I have always been drawn to abstract works, particularly those with darker, unclear themes. What I appreciated about my Randomness project is that the finished collection of images looked as though they could have been painted or drawn, but certainly not coded. Further, I enjoy hopping between analog and digital means of creative production; I don't think we explore such a process enough. I often feel stuck behind a computer for many of my class assignments. With the freedom to take a skill from this course and run with it, I feel as though this was a great opportunity to remove the computer from the process except for specific, minimal tasks including writing and running the code to generate images and using Illustrator to compose those images. As a challenge for myself, I thought it  beneficial to relinquish pieces of control I so dearly hold onto in many of my artistic projects. Further, I wanted to marry code, print material, and fine art tools through an almost addictive and compelling cycle of layering where the final product feels like a milestone, not a destination with no room for growth. I believe my work is able to breathe because although it is still and content for the moment, it is not quite "done" living.
+
+## _ANALOG_  
 
 ## INSPIRATION IMAGES  
 
@@ -42,4 +49,4 @@ _the completed composition of 25 generated images with warmth_, Billie Haas
 [_Process 13_](https://vimeo.com/50031370)  
 
 ## ANYTHING ELSE  
-not at the moment!
+i think i accidentally made a Rorschach test without realizing
