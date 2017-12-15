@@ -85,7 +85,7 @@ _the completed composition of 25 generated images with warmth_, Billie Haas
 [_MicroImage (Software 1)_](https://vimeo.com/81527119)  
 [_Process 13_](https://vimeo.com/50031370)  
 
-## ANYTHING ELSE  
+## OTHER THAN THAT WHICH HAS ALREADY BEEN STATED 
 i think i accidentally made a Rorschach test without realizing (ツ)_/¯
 - - -
 and to answer your question: i see a horse, or a donkey
