@@ -19,11 +19,34 @@ A list, in order:
 - graphite pencils vs. charcoal sticks and pencils vs. conte crayons
 - (conte crayons won)
 - camera
+- Photoshop
 
 ## WHY?  
 I have always been drawn to abstract works, particularly those with darker, unclear themes. What I appreciated about my Randomness project is that the finished collection of images looked as though they could have been painted or drawn, but certainly not coded. Further, I enjoy hopping between analog and digital means of creative production; I don't think we explore such a process enough. I often feel stuck behind a computer for many of my class assignments. With the freedom to take a skill from this course and run with it, I feel as though this was a great opportunity to remove the computer from the process except for specific, minimal tasks including writing and running the code to generate images and using Illustrator to compose those images. As a challenge for myself, I thought it  beneficial to relinquish pieces of control I so dearly hold onto in many of my artistic projects. Further, I wanted to marry code, print material, and fine art tools through an almost addictive and compelling cycle of layering where the final product feels like a milestone, not a destination with no room for growth. I believe my work is able to breathe because although it is still and content for the moment, it is not quite "done" living.
 
 ## _ANALOG_  
+![](https://user-images.githubusercontent.com/31553156/34029732-fd753d20-e137-11e7-84e9-e02f93698a71.png)
+
+## THE PROCESS OF _ANALOG_ (raw images) 
+
+![](https://user-images.githubusercontent.com/31553156/34030514-6928a748-e13b-11e7-8d82-24f20ce338a0.png)
+_blobs spit out of processing_
+
+![](https://user-images.githubusercontent.com/31553156/34030513-691c66c2-e13b-11e7-832a-f3aaea402e7c.png)
+_making the first composition, p1_
+
+![](https://user-images.githubusercontent.com/31553156/34030511-690aa3ce-e13b-11e7-9989-847a5fbed245.png)
+_making the first composition, p2_
+
+![](https://user-images.githubusercontent.com/31553156/34030510-69001fee-e13b-11e7-8be3-2fd8a7f6e05a.png)
+_the top 9 photocopies at varying stages_
+
+![](https://user-images.githubusercontent.com/31553156/34030512-69132030-e13b-11e7-8d04-f2c642acfe80.png)
+_making the final composition for print_
+
+![](https://user-images.githubusercontent.com/31553156/34030744-3cdc1962-e13c-11e7-94de-b784b83d9d1c.png)
+_five steps with conte crayons_
+
 
 ## INSPIRATION IMAGES  
 
@@ -49,4 +72,4 @@ _the completed composition of 25 generated images with warmth_, Billie Haas
 [_Process 13_](https://vimeo.com/50031370)  
 
 ## ANYTHING ELSE  
-i think i accidentally made a Rorschach test without realizing
+i think i accidentally made a Rorschach test without realizing ¯\_(ツ)_/¯
