@@ -17,6 +17,9 @@ This project will use processing and possibly python to write the random sequenc
 I currently do not have a plan for a physical media output. The current output plan is to form characters into strings in a pdf file, or to use a library of drawn amino acid structures to create a digital model of the genome.  
 
 Update 12/7/2017: Processing to call images of standard amino acid residues. 
+Update 12/15/2017: Instead of png-images, segments of the primary-chain are circles of varying properties.
+Update 12/17/2017: Using createWriter() function I was able to record the nucleotide sequence to a text-file.
+Update 12/18/2017: Using createReader() and modification for input from previously generated text-file, may be tested.
 
 ## WHY?  
 DNA/RNA are the basis for life as we know it. Genome sequences code for the different traits in organisms living (like humans and rabbits) and non-living(like viruses and organelles). While a codon on a chromosome may code for which muscles are used in a heartbeat, who is to say that the heartbeat doesn't have its own word. Abstractly People attach onomatopoeia words to sounds. Additionally, people are able to create proteins in a lab by binding peptide chains to each other. This does not necessarily give life to an active protein. For a protein to be functional, it must "fold" into secondary, tertiary, and quaternary structures that give it proper surface area for active-sites. This project gives 'art' and chance to imitate 'life' by 'folding' the protein into a conceptual media.
