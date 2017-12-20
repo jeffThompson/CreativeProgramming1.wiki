@@ -20,7 +20,7 @@ Ideally the concept for this will be a loose representation of nature. I want to
 
 Processing will be a big part of  my project as that is where I will be generating all of my images.
 
-Most of my project will be building off of previously leanred material in the class, and creating interesting images from simple shapes. 
+Most of my project will be building off of previously learned material in the class, and creating interesting images from simple shapes. # 
 
 ### WHY?
 ***
@@ -32,5 +32,7 @@ I love are that is made of simple objects that when used together creates such a
 ***
 ![](http://2ff8n03drmib1b12373aauek-wpengine.netdna-ssl.com/assets/images/Art/Fibronacci/fibonacciSpiralALOE.jpg)
 ![](http://2ff8n03drmib1b12373aauek-wpengine.netdna-ssl.com/assets/images/Art/Fibronacci/nautilus%20shell.jpg)
-![](file:///Users/kylabarry/Desktop/Creative%20Programming%20/BarryKyla_FinalProject/BarryKyla_FinalProject.gif)
+
 [Fibonacci Nature](https://www.youtube.com/watch?v=nt2OlMAJj6o)
+
+[Fibonacci Part 1](https://www.instagram.com/p/Bc7_ItOHS8Y/?taken-by=auto_focuss)
