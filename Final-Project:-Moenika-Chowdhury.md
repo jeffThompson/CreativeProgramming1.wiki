@@ -1,7 +1,7 @@
 # BRIEF DESCRIPTION
 I incorporated MIDI data into Processing to create MIDI data visualization, adding another dimension and emotion to listening to music. Each piece of music is unique, and no one experiences them the same way, therefore each midi file will produce a unique visual for the listener and view. Individualism in music is very inspiring, and has the ability to spark creativity in many mediums.  
 
-# DETAILED DESCRIPTION
+# VISUALIZING MUSICAL EMOTION
 I used Max MSP and Processing to take the note data from MIDI files to create a visualization in the form of a video. Introducing color, shapes, and lines into my art is the goal, since most people cannot describe what they see when listening to music. Moreover, I wanted to add another element to these pieces of music. For me, listening to music is an emotional experience. Each song has a specific memory in my brain. Therefore, when making these videos of these different songs I used colors that resonated with me for the piece. 
 
 I used Max MSP to take in MIDI files and parse the data, giving me all of the note values in the pieces. Below is my patch. 
@@ -42,14 +42,14 @@ Clair de Lune is a very popular piece and while researching I saw that it was a 
 
 I love how these turned out because they are so different. Watch with headphones for the full experience.
 
-# TECHNICAL NEEDS
+# RESOURCES
 1. Processing
 2. Max MSP 
 3. iMovie (for exporting the video)
 4. Quicktime (for recording the screen)
 5. Vimeo (for uploading the videos)
 
-# WHY?
+# ADDING ANOTHER DIMENSION TO MUSIC
 
 As a musician I am always looking for ways to be inspired, and I find that art truly inspires the music that I write, which is why I want to take a song and see how it would paint a picture, or in my case code a piece of art. I also am very interested in data visualization, because data comes in many forms and can be described and experienced in so many ways. It is very intriguing, and I want to learn how to utilize it more in my projects. 
 
