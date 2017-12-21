@@ -1,0 +1,26 @@
+**BRIEF DESCRIPTION**
+
+I wanted to make a music visualizer using Processing.
+
+**DETAILED DESCRIPTION**
+
+Using a variety of different techniques from the semester, I wanted to created a visualizer.  This visualizer would react to various audio cues, and change certain parameters with these triggers.  The main trigger would cause a complete change in the scene, allowing for a new technique to be displayed.
+
+**TECHNICAL NEEDS**
+
+- Processing
+- Minim (Processing Library)
+- Processing.org
+
+**WHY?**
+
+Especially in certain time periods, visual art loses context without the relevant music of the time, and so I see it as important to integrate audio and visual experiences.  Also, album art or a music video are often timesthe defining features of a song or album, and so providing visual accompaniment can often times change/enhance the listening experience.  
+
+**INSPIRATION IMAGES**
+
+![](https://f4.bcbits.com/img/a3560232044_10.jpg)
+![](https://img00.deviantart.net/37f5/i/2010/006/8/7/dmt_by_jackcomstock.jpg)
+
+**FINAL SKETCHES**
+
+![](https://www.youtube.com/watch?v=ScIecQlx4vk&feature=youtu.be)
