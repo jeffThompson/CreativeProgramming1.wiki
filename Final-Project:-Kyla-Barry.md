@@ -33,8 +33,11 @@ I have always been curious about the patterns and objects we see in our environm
 ***
 ![](http://2ff8n03drmib1b12373aauek-wpengine.netdna-ssl.com/assets/images/Art/Fibronacci/fibonacciSpiralALOE.jpg)
 ![](http://2ff8n03drmib1b12373aauek-wpengine.netdna-ssl.com/assets/images/Art/Fibronacci/nautilus%20shell.jpg)
+![](https://i.ytimg.com/vi/nt2OlMAJj6o/maxresdefault.jpg)
+![](http://farm5.static.flickr.com/4054/4565095011_d5018510a5.jpg)
 
 [Fibonacci Nature](https://www.youtube.com/watch?v=nt2OlMAJj6o)
+
 
 ###  FINAL IMAGES
 ***
