@@ -1,4 +1,4 @@
-### Fibonacci's Fabrication
+### FIBONACCI'S FABRICATIONS
 ***
 
 Fibonacci’s Fabrications is a group of Processing sketches that emulate Fibonacci patterns within nature, and explores the random places that these patterns have been found in. It draws a parallel between numbers and data in organic forms.
