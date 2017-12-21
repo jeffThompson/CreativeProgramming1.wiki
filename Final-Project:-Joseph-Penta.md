@@ -27,13 +27,14 @@ Once the single-letter abbreviations are written there are multiple ways to refi
 
 ## TECHNICAL NEEDS  
 This project used Processing and Microsoft Paint features:
-* Example code Topics>Interaction>Follow3 was modified to fit the desired biological design. 
+* Example code Topics>Interaction>Follow3 was modified to fit the desired biological design. The code allows for a group of segments to be dragged by a leading object. Like with a real objects, pieces of the chain stay in place until the slack is sufficiently pulled. In this case, the lead node travels far enough to 'Pull Amino acids out of the Ribosome.' 
 * Array codes were used to increase the length of 'chain' shapes. The length of the code is randomly determined by the parameters of the stop codon function. A While loop was used, with the stop codon triggering the loop's stop as well.
 * Arrays were also used to generate codons with equal probability, but If/Else blocks were uses for generating events with non-equal probabilities.
 * Some photos of both Cellular pieces as well as Lewis-Structures of molecules were retrieved from Google Image search and modified using MS Paint. Not all images were used in the final iteration.
 * A keyPressed() function was added to toggle the display of the organelle images in the background.
 * Comments are in the code to try to explain the functions of adjacent code.
 * This code can easily be modified to show a long segmented animal such as a worm or snake. This is done by replacing the first codon with a head, and stop codon with a tail. 
+* A createWriter function was able to generate two text files with data. The text file GenomeTEST was formatted to be read by a BufferedReader function, but the createReader didn't translate the text file into working graphic objects as intended.
 
 ## WHY?  
 DNA/RNA are the basis for life as we know it. Genome sequences code for the different traits in organisms living (like humans and rabbits) and non-living(like viruses and organelles). While a codon on a chromosome may code for which muscles are used in a heartbeat, who is to say that the heartbeat doesn't have its own word. Abstractly People attach onomatopoeia words to sounds. Additionally, people are able to create proteins in a lab by binding peptide chains to each other. This does not necessarily give life to an active protein. For a protein to be functional, it must "fold" into secondary, tertiary, and quaternary structures that give it proper surface area for active-sites. This project gives 'art' and chance to imitate 'life' by 'folding' the protein into a conceptual media.
@@ -65,6 +66,8 @@ A source image for some background objects.
 Fun glitch with the rotate function, that shoots all the aminos acid residues randomly around, until 'caught' by the methionine.
 
 Note: Life isn't perfect and the code herein. may not always translate to amino acids. A majority of human genes do not code for known proteins.
+
+![Antman was left out](https://lumiere-a.akamaihd.net/v1/images/usa_avengers_chi_antman_n_5b0fb672.png?region=0%2C0%2C300%2C300)
 
 Update 12/7/2017: Processing to call images of standard amino acid residues. 
 
