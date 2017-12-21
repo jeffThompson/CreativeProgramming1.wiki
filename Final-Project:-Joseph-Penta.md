@@ -48,10 +48,13 @@ A chart that includes a 21st Amino Acid: Selenocysteine(U) as well as the bondin
 
 The genome for a species of E.Coli bacteria.
 
+![](http://3.bp.blogspot.com/-WMDKz54WFG0/UQDBy8b_L-I/AAAAAAAAAKs/EP6G73F9msQ/s1600/Organelles+of+the+cell.jpg)
+
+A source image for some background objects. 
+
 ![](https://pbs.twimg.com/media/DRjGTBMVoAEuM6U.jpg)
 
 Fun glitch with the rotate function, that shoots all the aminos acid residues randomly around, until 'caught' by the methionine.
-
 
 Note: Life isn't perfect and the code herein. may not always translate to amino acids. A majority of human genes do not code for known proteins.
 
