@@ -37,6 +37,13 @@ This project used Processing and Microsoft Paint features:
 * This code can easily be modified to show a long segmented animal such as a worm or snake. This is done by replacing the first codon with a head, and stop codon with a tail. 
 * A createWriter function was able to generate two text files with data. The text file GenomeTEST was formatted to be read by a BufferedReader function, but the createReader didn't translate the text file into working graphic objects as intended.
 * Took screenshots of code and resulting graphics and manually uploaded them to the Twitter-bot as a host for this page's images.
+![](https://pbs.twimg.com/media/DRkNEiFUIAEPVGW.jpg)
+
+Possible background images
+
+![](https://pbs.twimg.com/media/DRkNtuIVQAA8i_z.jpg:large)
+
+Resultant text files for a random run
 
 ## WHY?  
 DNA/RNA are the basis for life as we know it. Genome sequences code for the different traits in organisms living (like humans and rabbits) and non-living(like viruses and organelles). This does not necessarily give life to an active protein. For a protein to be functional, it must "fold" into secondary, tertiary, and quaternary structures that give it proper surface area for active-sites. This project gives 'art' and chance to imitate 'life' by 'folding' the protein into a conceptual media. This program creates the sequence of DNA from scratch and then allows a complimentary primary structure of a prospective protein to wind and bend, as it tries to "fold." In reality, the code does not account for tertiary bonds such as Cysteines' disulfide bridges, Proline bends, or Van der Waal's interactions. This does not mean the program lacks any semblance of a biological construct moving through its setting. The peptide chain moves with a natural flow, as if in an aqueous environment, reconstructs a new sequence when the program is restarted.
