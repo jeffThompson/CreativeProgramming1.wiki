@@ -28,7 +28,7 @@ Especially in certain time periods, visual art loses context without the relevan
 Picture of a modified flow field I tried importing into my project
 ![](https://i.imgur.com/r6COkYc.png?1)
 
-End resulting of trying to port said flow field into my code
+End resulting of trying to integrate said flow field into my end code
 ![](https://i.imgur.com/9cpdXZG.png?1)
 
 Looped Rectangles
