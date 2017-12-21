@@ -4,7 +4,12 @@ Using computer coding programs, a genome sequence will be randomly generated. Th
 ### Stage 1: Base Program design
 Three variables will be set in Processing to assign a sequence of Codon Nucleic Acid residues: Adenine(A), Guanine(G), Uracil(U), and Cytosine(C). This program will write a random dummy genome to test further stages. This genome will be written to a text or pdf format file, to create a library for a Python code. Another possibility is to have the same Processing code translate the amino acid described by the 3-codon structure, and record the single-letter abbreviation to a text or pdf format file. This sequence could create words using 21 of the 26 letters of the alphabet, and "stop" sequences as 'spaces,' in order to write words, sentences, or maybe paragraphs.
 
-Note: There is a library in UMDNJ/Rutgers-Piscataway dedicated to the record keeping of genomes from known proteins. These sequences could also server as templates for a python program that read codons and translated peptides.
+### Screenshots:
+
+![Second Build, 5th Iteration](https://pbs.twimg.com/media/DRirQYUUQAEsMcD.jpg:large)
+#### After the Genome is generated, a "Ribosome" body translates the codon triplets into their respective Amino Acids.
+
+
 
 ### Stage 2: Stretch Goal
 Once the single-letter abbreviations are written there are multiple ways to refined them further. 
