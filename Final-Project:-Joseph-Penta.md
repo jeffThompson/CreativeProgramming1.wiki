@@ -9,7 +9,8 @@ Three variables will be set in Processing to assign a sequence of Codon Nucleic 
 ![Second Build, 5th Iteration](https://pbs.twimg.com/media/DRirQYUUQAEsMcD.jpg:large)
 #### After the Genome is generated, a "Ribosome" body translates the codon triplets into their respective Amino Acids.
 
-
+![Second Build, 5th Iteration](https://pbs.twimg.com/media/DRi053oVQAAse1u.jpg:large)
+#### Added non-white background to simulate a water-rich cytoplasmic environment.
 
 ### Stage 2: Stretch Goal
 Once the single-letter abbreviations are written there are multiple ways to refined them further. 
