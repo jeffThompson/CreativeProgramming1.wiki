@@ -20,6 +20,8 @@ Especially in certain time periods, visual art loses context without the relevan
 
 ![](https://f4.bcbits.com/img/a3560232044_10.jpg)
 ![](https://img00.deviantart.net/37f5/i/2010/006/8/7/dmt_by_jackcomstock.jpg)
+![](http://deonvsearth.com/wp-content/uploads/2014/10/emergency-broadcast.jpg)
+![](http://themindunleashed.com/wp-content/uploads/2015/08/nasir-3.jpg)
 
 **FINAL SKETCHES**
 
