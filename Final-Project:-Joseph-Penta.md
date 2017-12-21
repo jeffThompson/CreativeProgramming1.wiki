@@ -18,7 +18,7 @@ Three variables will be set in Processing to assign a sequence of Codon Nucleic 
 ##### The console keeps track of the weight of the molecule. This is based on the nominal weights of residues as well as the 'book ending' water molecule. Clicking in the graphic allows the user to save the Codon sequence, and the final totaled molecular weight.
 
 ![Second Build, 5th Iteration](https://pbs.twimg.com/media/DRjntDXVwAAHlgX.jpg:large)
-##### Added a second class array to create background organelles, giving the sense of depth
+##### Added alpha values to residue colors, as well as a second class array to create background organelles, giving the sense of depth.
 
 ### Stretch Goal Stage:
 Once the single-letter abbreviations are written there are multiple ways to refined them further. 
@@ -26,9 +26,14 @@ Once the single-letter abbreviations are written there are multiple ways to refi
 * A python program could read and spell-check the words to form a semi-coherent English phrase or poem. It most likely won't make any grammatical sense.
 
 ## TECHNICAL NEEDS  
-This project will use processing and possibly python to write the random sequences of peptides and nucleotides. Processing can be used to draw the Lewis-structures of the amino acids that form. Python can be used to record, read, and write language that is translated. A piece of coding that I would need to learn is if Python could use logical operators to 'spell-check' and correct words that are produced.
-
-I currently do not have a plan for a physical media output. The current output plan is to form characters into strings in a pdf file, or to use a library of drawn amino acid structures to create a digital model of the genome.  
+This project used Processing and Microsoft Paint features:
+* Example code Topics>Interaction>Follow3 was modified to fit the desired biological design. 
+* Array codes were used to increase the length of 'chain' shapes. The length of the code is randomly determined by the parameters of the stop codon function. A While loop was used, with the stop codon triggering the loop's stop as well.
+* Arrays were also used to generate codons with equal probability, but If/Else blocks were uses for generating events with non-equal probabilities.
+* Some photos of both Cellular pieces as well as Lewis-Structures of molecules were retrieved from Google Image search and modified using MS Paint. Not all images were used in the final iteration.
+* A keyPressed() function was added to toggle the display of the organelle images in the background.
+* Comments are in the code to try to explain the functions of adjacent code.
+* This code can easily be modified to show a long segmented animal such as a worm or snake. This is done by replacing the first codon with a head, and stop codon with a tail. 
 
 ## WHY?  
 DNA/RNA are the basis for life as we know it. Genome sequences code for the different traits in organisms living (like humans and rabbits) and non-living(like viruses and organelles). While a codon on a chromosome may code for which muscles are used in a heartbeat, who is to say that the heartbeat doesn't have its own word. Abstractly People attach onomatopoeia words to sounds. Additionally, people are able to create proteins in a lab by binding peptide chains to each other. This does not necessarily give life to an active protein. For a protein to be functional, it must "fold" into secondary, tertiary, and quaternary structures that give it proper surface area for active-sites. This project gives 'art' and chance to imitate 'life' by 'folding' the protein into a conceptual media.
