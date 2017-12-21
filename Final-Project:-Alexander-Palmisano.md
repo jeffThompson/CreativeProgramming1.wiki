@@ -23,12 +23,16 @@ Especially in certain time periods, visual art loses context without the relevan
 
 **FINAL SKETCHES**
 
-[Picture of a modified flow field I tried importing into my project](https://i.imgur.com/r6COkYc.png?1)
+Picture of a modified flow field I tried importing into my project
+![](https://i.imgur.com/r6COkYc.png?1)
 
-[End resulting of trying to port said flow field into my code](https://i.imgur.com/9cpdXZG.png?1)
+End resulting of trying to port said flow field into my code
+![](https://i.imgur.com/9cpdXZG.png?1)
 
-[Looped Rectangles](https://i.imgur.com/MlJGeWz.png?1)
+Looped Rectangles
+![](https://i.imgur.com/MlJGeWz.png?1)
 
-[Randomized, rotating arcs](https://i.imgur.com/QmVgykD.png?1)
+Randomized, rotating arcs
+![](https://i.imgur.com/QmVgykD.png?1)
 
 [Video of Visualizer Running](https://www.youtube.com/watch?v=ScIecQlx4vk&feature=youtu.be_)
