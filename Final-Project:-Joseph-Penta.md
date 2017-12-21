@@ -14,7 +14,7 @@ Three variables will be set in Processing to assign a sequence of Codon Nucleic 
 ![Second Build, 3th Iteration](https://pbs.twimg.com/media/DRi2fwcVAAAJD7Z.jpg:large)
 #### If there is a VERY long Primary Sequence (one dimension chain) of amino acids, then the  sequence "folds" into a make-shift Secondary Structure. This program however, does not follow the natural rules for folding, because of limits in collision detection.
 
-![Second Build, 3th Iteration]https://pbs.twimg.com/media/DRjBHQSVwAAtIJa.jpg:large)
+![Second Build, 3th Iteration](https://pbs.twimg.com/media/DRjBHQSVwAAtIJa.jpg:large)
 #### The console keeps track of the weight of the molecule. This is based on the nominal weights of residues as well as the 'book ending' water molecule. Clicking in the graphic allows the user to save the Codon sequence, and the final totaled molecular weight.
 
 ### Stage 2: Stretch Goal
