@@ -11,6 +11,7 @@ Using a variety of different techniques from the semester, I wanted to created a
 - Processing
 - Minim (Processing Library)
 - Processing.org
+- [This Processing Flow Field](https://www.openprocessing.org/sketch/157576)
 
 **WHY?**
 
@@ -38,3 +39,7 @@ Randomized, rotating arcs
 ![](https://i.imgur.com/QmVgykD.png?1)
 
 [Video of Visualizer Running](https://www.youtube.com/watch?v=ScIecQlx4vk&feature=youtu.be_)
+
+**COOL STUFF**
+
+[Some cool stuff made with noise in Processing](https://joshuadavis.com/Noise-Paintings)
