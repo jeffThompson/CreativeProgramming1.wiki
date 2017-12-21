@@ -12,7 +12,7 @@ Three variables will be set in Processing to assign a sequence of Codon Nucleic 
 ![Second Build, 3th Iteration](https://pbs.twimg.com/media/DRi053oVQAAse1u.jpg:large)
 #### Added non-white background to simulate a water-rich cytoplasmic environment. Boundaries for movement of the Methionine head are just out of the setup screen, but not infinite. This gives a slight microscope feel, as the protein goes in and out of the view finder.
 ![Second Build, 3th Iteration](https://pbs.twimg.com/media/DRi2fwcVAAAJD7Z.jpg:large)
-#### If there is a VERY long Primary Sequence (one dimension chain) of amino acids, then the  sequence "folds" into a make-shift Secondary Structure.
+#### If there is a VERY long Primary Sequence (one dimension chain) of amino acids, then the  sequence "folds" into a make-shift Secondary Structure. This program however, does not follow the natural rules for folding, because of limits in collision detection.
 
 ### Stage 2: Stretch Goal
 Once the single-letter abbreviations are written there are multiple ways to refined them further. 
