@@ -11,6 +11,7 @@ Three variables will be set in Processing to assign a sequence of Codon Nucleic 
 
 ![Second Build, 3th Iteration](https://pbs.twimg.com/media/DRi053oVQAAse1u.jpg:large)
 ##### Added non-white background to simulate a water-rich cytoplasmic environment. Boundaries for movement of the Methionine head are just out of the setup screen, but not infinite. This gives a slight microscope feel, as the protein goes in and out of the view finder.
+
 ![Second Build, 3th Iteration](https://pbs.twimg.com/media/DRi2fwcVAAAJD7Z.jpg:large)
 ##### If there is a VERY long Primary Sequence (one dimension chain) of amino acids, then the  sequence "folds" into a make-shift Secondary Structure. This program however, does not follow the natural rules for folding, because of limits in collision detection.
 
@@ -20,10 +21,10 @@ Three variables will be set in Processing to assign a sequence of Codon Nucleic 
 ![Second Build, 5th Iteration](https://pbs.twimg.com/media/DRjntDXVwAAHlgX.jpg:large)
 ##### Added alpha values to residue colors, as well as a second class array to create background organelles, giving the sense of depth.
 
-### Stretch Goal Stage:
-Once the single-letter abbreviations are written there are multiple ways to refined them further. 
-* A processing program to draw the chain of peptides from a library of shapes based on the functional residues.
-* A python program could read and spell-check the words to form a semi-coherent English phrase or poem. It most likely won't make any grammatical sense.
+![](https://pbs.twimg.com/media/DRkEyaLV4AAUnRR.jpg:large)
+##### Used MS Paint and Color Selector to match the backgrounds of both the PNG images and the animated graphic.
+
+![Final Build](https://pbs.twimg.com/media/DRkDoFzVoAEHj1H.jpg:large)
 
 ## TECHNICAL NEEDS  
 This project used Processing and Microsoft Paint features:
@@ -35,6 +36,7 @@ This project used Processing and Microsoft Paint features:
 * Comments are in the code to try to explain the functions of adjacent code.
 * This code can easily be modified to show a long segmented animal such as a worm or snake. This is done by replacing the first codon with a head, and stop codon with a tail. 
 * A createWriter function was able to generate two text files with data. The text file GenomeTEST was formatted to be read by a BufferedReader function, but the createReader didn't translate the text file into working graphic objects as intended.
+* Took screenshots of code and resulting graphics and manually uploaded them to the Twitter-bot as a host for this page's images.
 
 ## WHY?  
 DNA/RNA are the basis for life as we know it. Genome sequences code for the different traits in organisms living (like humans and rabbits) and non-living(like viruses and organelles). While a codon on a chromosome may code for which muscles are used in a heartbeat, who is to say that the heartbeat doesn't have its own word. Abstractly People attach onomatopoeia words to sounds. Additionally, people are able to create proteins in a lab by binding peptide chains to each other. This does not necessarily give life to an active protein. For a protein to be functional, it must "fold" into secondary, tertiary, and quaternary structures that give it proper surface area for active-sites. This project gives 'art' and chance to imitate 'life' by 'folding' the protein into a conceptual media.
