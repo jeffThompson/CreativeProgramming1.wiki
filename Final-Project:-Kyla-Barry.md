@@ -42,5 +42,6 @@ I have always been curious about the patterns and objects we see in our environm
 
 
 [Fibonacci Part 1](https://www.instagram.com/p/Bc7_ItOHS8Y/?taken-by=auto_focuss)
+
 [Gif 1](https://www.pinterest.com/pin/475692779384251399/)
 
