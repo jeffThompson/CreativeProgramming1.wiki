@@ -14,7 +14,7 @@ Using a variety of different techniques from the semester, I wanted to created a
 
 **WHY?**
 
-Especially in certain time periods, visual art loses context without the relevant music of the time, and so I see it as important to integrate audio and visual experiences.  Also, album art or a music video are often timesthe defining features of a song or album, and so providing visual accompaniment can often times change/enhance the listening experience.  
+Especially in certain time periods, visual art loses context without the relevant music of the time (and vice-versa), and so I see it as important to integrate audio and visual experiences.  Also, album art or a music video are often the defining features of a song or album, and so providing visual accompaniment can often times change/enhance the listening experience.  
 
 **INSPIRATION IMAGES**
 
