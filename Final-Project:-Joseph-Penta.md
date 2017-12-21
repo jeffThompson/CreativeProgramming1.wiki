@@ -28,8 +28,11 @@ This project will use processing and possibly python to write the random sequenc
 I currently do not have a plan for a physical media output. The current output plan is to form characters into strings in a pdf file, or to use a library of drawn amino acid structures to create a digital model of the genome.  
 
 Update 12/7/2017: Processing to call images of standard amino acid residues. 
+
 Update 12/15/2017: Instead of png-images, segments of the primary-chain are circles of varying properties.
+
 Update 12/17/2017: Using createWriter() function I was able to record the nucleotide sequence to a text-file.
+
 Update 12/18/2017: Using createReader() and modification for input from previously generated text-file, may be tested.
 
 ## WHY?  
