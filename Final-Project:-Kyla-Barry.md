@@ -2,31 +2,33 @@
 
 ***
 
-My project will be based off of the idea of how simple ideas make complex patterns. I will use rectangles, circles, and various polygons to generate different gifs that will all play on a loop. I want these gifs to be symbolic of nature and the different patterns that can be found within the world.
+Fibonacci’s Fabrications is a group of Processing sketches that emulate Fibonacci patterns within nature, and explores the random places that these patterns have been found in. It draws a parallel between numbers and data in organic forms.
 
 
 ### DETAILED DESCRIPTION
 ***
 
 
-I image squares forming the Fibonacci numbers image. The main difference though is that I want the squares to move around the center of the page. Rotating in a circle. I want the squares to eventually all line up and form never ending squares. I plan to map the color so as it rotates around it will change color. 
-
-Ideally the concept for this will be a loose representation of nature. I want to include colors found in the world and experiment with different shapes as well. I want to do a experiment with circles and different polygons. I think it could be very interesting with different stroke weights on different shapes and have them alternate. 
+The environment creates random patterns that can be tied to some of today’s most complex math and science. The complex and repeated shapes found in nature are intricate and mysterious because of their ability to replicate this arrangement. For example, something as small as the plant cell has a cell wall. This cell wall interconnects with other cells in the plant that are able to be replicated over and over within the organism. It is such a small organism, but it can easily replicate the same pattern consistently.
+ 
+For Fibonacci’s Fabrications, I wanted to explore the idea of randomness or mystery that can be found in nature that produces structures of the Fibonacci sequence. The data points of the rectangles in this are plotted using actual data from the first 2000 numbers in the Fibonacci sequence. The triangles use a random number between -800 to 800 to demonstrate the mysterious or random aspect that can be found in nature and its pattern.
+ 
+The program has two distinct parts: the Fibonacci squares and the randomized triangles. Fibonacci numbers were used in the rectangles within the first part of this drawing to show the pattern and depth to which nature can generate these types of shapes and patterns on a consistent basis. The triangles going in and out the scene represent the irregular way in which these patterns can randomly be found in.
 
 ### TECHNICAL NEEDS
 ***
 
 
 
-Processing will be a big part of  my project as that is where I will be generating all of my images.
+The original pieces of this projects were written and output in Processing. The one exception being the gif, for which I utilized Photoshop to create and show the evolution of the code. For this project I sourced: Daniel Shiffman’s YouTube Channel Coding Rainbow, Processing references on pow(), ArrayList[],  rotation, map() color, and data[].
+ 
 
-Most of my project will be building off of previously learned material in the class, and creating interesting images from simple shapes. # 
 
 ### WHY?
 ***
 
+I have always been curious about the patterns and objects we see in our environment. I have always been interested in biology, and love how everything that these patterns did when interconnected. The world is one big pattern that can get changed and manipulated at any time, and to any degree. By creating this program, it allowed me to explore the true possibility that these objects can create.
 
-I love are that is made of simple objects that when used together creates such a unique outcome. There is so many possibilities that I can do with this project, and I love that flexibility in choosing what I think looks the most pleasing. 
 
 ### INSPIRATION IMAGES
 ***
