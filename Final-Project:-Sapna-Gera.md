@@ -47,8 +47,8 @@ Some color inspirations
 ## PROCESS
 ![](https://i.imgur.com/YQGk5VJ.png)
 Getting blob detection to work
-![](https://i.pinimg.com/564x/ae/4e/a5/ae4ea5abeddd8e90a79ee60e24842196.jpg)
-![](https://i.pinimg.com/564x/87/ae/e0/87aee06bcde034b0333c4a4250a769c2.jpg)
+![](https://i.imgur.com/eZ5yPTc.png)
+![](https://i.imgur.com/vdERkNv.png)
 Trying to add a flow field into the background(as per my original idea)
 
 ## FINAL DOCUMENTATION
