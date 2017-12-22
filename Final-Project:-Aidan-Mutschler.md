@@ -20,13 +20,17 @@ I used the PGraphics tool to create the masks independently of the canvas so tha
 Like I said in my detailed description, I hope to create something visually compelling and interactive. I've always thought it was fascinating when artists use the human face as a type of canvas. I also am fascinated by the products that can come out of a little bit of chaos and randomness. I want to be able to create something that is a little bit jarring to look at. I also hope to create a product that is just as pleasing to look at as it is unsettling.
 
 **INSPIRATION IMAGES**
+
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/a/a6/The_Thing_%281982%29_theatrical_poster.jpg/220px-The_Thing_%281982%29_theatrical_poster.jpg)
+
 This is the movie poster for the 1982 film, "The Thing". This poster was designed by Drew Struzan. This was the original movie poster that inspired me to change my projects goal. While not necessarily a mask, the glowing light on the silhouette's face acts as one. While the "mask" is the main focus of the poster, the way in which it interacts with the surroundings is also a source of inspiration for my project.
 
 ![](https://cdn.cinematerial.com/p/297x/q3g4qzcp/hellraiser-movie-poster-md.jpg)
+
 This is the poster for the 1987 film, "Hellraiser". The poster was designed by Pulse Advertising. The character on the cover, Pinhead, while not technically wearing a mask gave me some inspiration in designing mine. This is the poster that gave me the idea to add the simple black line down the center of the mask. I found that something about the face being visually fragmented into sections added to the unsettling nature of these posters.
 
 ![](https://upload.wikimedia.org/wikipedia/en/2/26/Shutter08poster.jpg)
+
 This poster is from the 2008 film, "Shutter". This poster was the inspiration for adding chaos into the mask. I found something very jarring about the little snippets of what look to be photographs making up the face on the poster. 
 
 **FINAL PRODUCT**
