@@ -5,9 +5,13 @@ For my final project I plan on designing and programming several different "mask
 **DETAILED DESCRIPTION**
 
 My original plan for this project was to design a couple of masks inspired by traditional masks such as Day of the Dead masks or Native American face paint. However, I decided to stray away from that idea. The amount of research that would've been required to _truely_ understand the meaning behind these intricate designs was unrealistic in the scope of this project. And I would not want to portray ignorance or disrespect for things that I do not fully understand.
+
 So instead of going through with that idea, I decided to base my project around something I enjoy and understand. I am a big fan of horror movies, particularly the art and visual style of the promotional posters. These posters are tasked with conveying something unsettling or frightening with a single still image. Colors are often used to give the images an unnatural or other-wordly feeling. This type of imagery lent itself well to my project, masks being a rather common symbol within the genre. So before starting to create products I did some research on horror movie posters and tried to figure out what visual elements made them so effective. Below I show some of the posters that I took inspiration from.
+
 Instead of relying on altering the mask itself to create a different product I experimented with different color blending modes within processing. All the final images that I created are randomly generated in a way. The color blending modes reacted differently based on what the webcam was capturing, different lighting, and different colors. These different color blending modes aren't necessarily meant to take in constant flow of images from the webcam. This caused a nice chaos that ended up creating a very dynamic product.
+
 The different masks I created only had subtle changes. I changed the color of the eyes, made the eyes rotate around a center point, and added a single black line down the center. These changes, while minimal on the mask themselves, interacted with the background in different ways creating an entirely new product. 
+
 I used the PGraphics tool to create the masks independently of the canvas so that I could map the location of the mask to the location of the mouse. This allowed me to move the mask wherever I wanted on frame so that it would match my face. This method was much easier than using the pushMatrix/popMatrix to constantly attempt to translate the location. PGraphics allowed me to more precise and efficient.
 
 **TECHNICAL NEEDS**
