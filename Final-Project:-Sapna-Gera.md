@@ -32,6 +32,7 @@ Using the Kinect as a motion sensor.
 ***
 ![](https://i.pinimg.com/564x/89/66/3e/89663e91e4410412e312c33fb738c6ff.jpg)
 ![](https://i.pinimg.com/564x/28/64/bd/2864bdd0dd622db4a63af665752879b2.jpg)
+
 Some color inspirations
 
 ## PROCESS
@@ -47,10 +48,12 @@ Trying to add a flow field into the background(as per my original idea)
 ![](https://i.imgur.com/UW7REru.png)
 ![](https://i.imgur.com/nNGqDGH.png)
 Some screenshots of live user interactions. 
+
 ***
 [![Final Video](https://i.imgur.com/UTS2sjK.jpg)](https://vimeo.com/248413710 "Final Video - Click to Watch!")
 Click to watch the final video documentation. 
 
 ## ANYTHING ELSE
-I see the project becoming much bigger than it is now, and I hope to keep working on it and making improvements.
+I definitely learned a lot more about the capabilities of processing, it seems like anything is possible with a little research and motivation. I would still like to learn more about this program, and how I can implement it into future projects. 
+I see this project becoming much bigger than it is now, and I hope to keep working on it and making improvements.
 Thank you! 
