@@ -1,4 +1,9 @@
-Though still a projection installation, the final project is much different than the original concept. The live-streaming was too ambitious and the interaction system was too finicky, constantly mistaking a computer for a body and parts of the animations for faces. I scraped the printout idea, trading for projecting texts instead. Still projecting, still interacting, but on a smaller scale.
+Though still a projection installation, the final project is much different than the original concept. The live-streaming was too ambitious and the interaction system was too finicky, constantly mistaking a computer for a body and parts of the animations for faces. I scraped the printout idea, trading for projecting texts instead. Still projecting, still interacting, but on a smaller scale. Still working on going simpler.
+
+## Final Installation
+Here's the final GitHub project: https://github.com/austince/projection   
+Here are the prototypes for the animations: https://github.com/austince/projection-protos  
+Here's a recap video from the installation: https://vimeo.com/248395998  
 
 ## BRIEF DESCRIPTION
 This project will be a projection installation that will be a series of projected animations, one on the floor and one on the wall. The wall animations will cycle and repeat. The floor animation will be inviting and ask people to move on it. When a person enters the projection, all animations will stop and present the individual with anxious messages, only returning to the original animations after they have left.
@@ -31,15 +36,16 @@ I think interactive installations are the most fun to go see and can still maint
 
 ### VJing  
 While I'm not too into VJing as a concept, the projections are cool.  
-
 ![](https://static.wixstatic.com/media/c73549_2656de73b9e04a76aa38b5793769e296.png/v1/fill/w_979,h_495,al_c,usm_0.66_1.00_0.01/c73549_2656de73b9e04a76aa38b5793769e296.png)  
-![](https://static.wixstatic.com/media/c73549_af96eedc094c4e7d9f6b6fe1635d7a1b.jpg/v1/fill/w_979,h_495,al_c,q_85,usm_0.66_1.00_0.01/c73549_af96eedc094c4e7d9f6b6fe1635d7a1b.webp)    
 
 ### Anxiety
 Clem Crosby's paintings:  
 ![](https://apollo.imgix.net/content/uploads/2015/11/Crosby_My-my-shivers_2015_H7565_300dpi.jpg?auto=compress,enhance,format&crop=faces,entropy,edges&fit=crop&w=800&h=615)
 
 ### Visuals
+#### Jaime xx's _In Colour_  
+![In Colour](http://jamiexx.com/stylesheets/images/incolour-packshot.jpg)
+
 #### Oskar Fischinger
 https://www.google.com/logos/doodles/2017/fischinger/fischinger17.9.html?hl=en
 
@@ -48,12 +54,10 @@ https://youtu.be/they7m6YePo?t=1m20s
 The small circles in motion at 5:23 are great. They move in pairs against a solid background, seemingly independently existent, but are alike to every other pair of circles on the page.   
 ![An Optical Poem](https://i.imgur.com/CsyOwuV.png)
 
-
 #### Walther Ruttmann
 https://youtu.be/aHZdDmYFZN0?t=22s
 Ruttmann is much simpler than Fischinger, which I should probably try for as well as there will be a lot going on. 
 ![Walther Ruttmann](https://i.imgur.com/l2h2SWi.png)
-
 
 #### Len Lye - "Rainbow Dance"
 https://www.youtube.com/watch?v=AHN9IHGQxk8  
