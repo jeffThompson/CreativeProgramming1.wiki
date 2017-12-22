@@ -16,15 +16,6 @@ This project was written and output in Processing. I used the video library to c
 I have always been inspired by the movement and curves of the body, especially in dance. I wanted to create an interactive space where the user can dance and explore their own curves, or in contrast, watch the cluter move around them and meditate. I am interested in user experience design and am excited to see how different people interact with this piece.   
 
 ## INSPIRATION IMAGES
-
-![](https://flashyprogramming.files.wordpress.com/2009/12/perlin0192.png)
-![](https://flashyprogramming.files.wordpress.com/2009/12/perlin14125.png)
-![](https://flashyprogramming.files.wordpress.com/2009/12/perlin5701.png)
-
-Visual representations of Perlin Noise using Processing.
-(https://www.openprocessing.org/sketch/6707)
-
-***
 ![](https://i.pinimg.com/originals/35/ba/de/35bade8ecf3e6d5508ad50957553d134.png)
 ![](https://i.pinimg.com/originals/33/1f/f7/331ff7ab5b9b0ea05b94077ab1d6aaa3.png)
 ![](https://i.pinimg.com/originals/06/92/08/0692087d77dfaf98d834dec40213efaa.png)
@@ -41,12 +32,12 @@ Using the Kinect as a motion sensor.
 ***
 ![](https://i.pinimg.com/564x/89/66/3e/89663e91e4410412e312c33fb738c6ff.jpg)
 ![](https://i.pinimg.com/564x/28/64/bd/2864bdd0dd622db4a63af665752879b2.jpg)
-![](https://i.pinimg.com/564x/e9/2b/bd/e92bbd50daad0d87baaf668f4f7e49e1.jpg)
-
 Some color inspirations
+
 ## PROCESS
 ![](https://i.imgur.com/YQGk5VJ.png)
 Getting blob detection to work
+***
 ![](https://i.imgur.com/eZ5yPTc.png)
 ![](https://i.imgur.com/vdERkNv.png)
 Trying to add a flow field into the background(as per my original idea)
@@ -55,8 +46,10 @@ Trying to add a flow field into the background(as per my original idea)
 ![](https://i.imgur.com/yoUuL7t.png)
 ![](https://i.imgur.com/UW7REru.png)
 ![](https://i.imgur.com/nNGqDGH.png)
-
+Some screenshots of live user interactions. 
+***
 [![Final Video](https://i.imgur.com/UTS2sjK.jpg)](https://vimeo.com/248413710 "Final Video - Click to Watch!")
+Click to watch the final video documentation. 
 
 ## ANYTHING ELSE
 I see the project becoming much bigger than it is now, and I hope to keep working on it and making improvements.
