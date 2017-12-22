@@ -43,7 +43,7 @@ For this mask the eyes were rotating around a center point. You can see the circ
 
 I like how my face is just visible through the mask. The mask itself was on the DIFFERENCE blending mode while the background was on SUBTRACT, which just made everything that wasn't directly behind the mask black. Also no eyes on this one.
 
-![](https://https://i.imgur.com/JNRxPkp.png)
+![](https://i.imgur.com/JNRxPkp.png)
 
 My favorite part of this one is how the horizontal lines from the top of the mask stop at the bridge of the nose and how the color distortion looks like rainbow static streaming from the eyes.
 
