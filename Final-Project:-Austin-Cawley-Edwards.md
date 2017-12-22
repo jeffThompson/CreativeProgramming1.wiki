@@ -77,5 +77,9 @@ https://scontent-lga3-1.cdninstagram.com/vp/2d611d74087d08522abe9f77d9568f51/5A2
 For the floor, I want something a little noisier than this, but I like the moving circles a lot.
 
 ## ANYTHING ELSE  
+I used a lot of others people's work in this and am very grateful. I will get to listing all credits.  
+The music in the video is from his [NY is Killing Me](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwjRv6TCsJzYAhXjQt8KHbKMBrIQyCkILDAA&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DW7c3wRzUUjs&usg=AOvVaw2_pR5lhEU4tazik31yA53_) and his + The xx's [On Hold](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwidncfNsJzYAhXhc98KHTN5C-gQyCkILDAA&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DIYvEhgYy35I&usg=AOvVaw1BDAMlUX4cgX8UGX79Speo).
+
+
 From the Stupid Hackathon, no tech involved, but I love the idea of projecting through something like this.  
 [Layers of Things](https://vimeo.com/205994659)
