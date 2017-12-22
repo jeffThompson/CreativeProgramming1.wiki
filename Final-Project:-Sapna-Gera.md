@@ -45,7 +45,7 @@ Using the Kinect as a motion sensor.
 
 Some color inspirations
 ## PROCESS
-![](https://i.pinimg.com/564x/0e/ad/5f/0ead5f8d9a723810f00271dbf0344a26.jpg)
+![](https://i.imgur.com/YQGk5VJ.png)
 Getting blob detection to work
 ![](https://i.pinimg.com/564x/ae/4e/a5/ae4ea5abeddd8e90a79ee60e24842196.jpg)
 ![](https://i.pinimg.com/564x/87/ae/e0/87aee06bcde034b0333c4a4250a769c2.jpg)
