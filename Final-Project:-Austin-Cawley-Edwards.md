@@ -11,7 +11,7 @@ This project will be a projection installation that will be a series of projecte
 ## DETAILED DESCRIPTION  
 The space will consist of one projector, a computer with a webcam, and a wall. The projector and the webcam should be facing the wall. The wall animations will be geometric, random, and fast-paced. The floor animation will play with moving perspective and a lot of color, hoping to invite passerby's to stop on it. The webcam shouldn't be noticeable; at first glance it should seem like the display is the only aspect of the piece. There should be enough space behind the computer / projector for a live physical audience to stand.
 
-When a person is seen to have entered the projection, the animations should stop only after they've had a little bit to play around. After, the animations on both the floor and the wall will be replaced with colorless text on a white background. On the wall, the text will be centered and only one sentence at a time. The texts will cycle, increasing with speed as the individual remains in the projection, and capping at a barely-readable pace. These messages will be almost commands, targeted at the person. The texts on the floor will print one by one and should be easy for the person to see. The goal would be to distract the person with the wall text before they look down and read the trail at their feet. These messages will be biting questions and comments directed at an individual. 
+When a person is seen to have entered the projection, the animations should stop only after they've had a little bit to play around. After, the animations on both the floor and the wall will be replaced with colorless text on a white background. On the wall, the text will be centered and only one sentence at a time. The texts will cycle, increasing with speed as the individual remains in the projection, and capping at a barely-readable pace. These messages will be almost commands, targeted at the person. The texts on the floor will print one by one and should facing so the person can read them. The goal would be to distract the person with the wall text before they look down and read the trail at their feet. These messages will be biting questions and comments directed at an individual. 
 
 When they leave, the texts should only continue for a short time before returning to the bright, playful animations that originally held their spot.
 
@@ -26,6 +26,14 @@ For the webcam, I used this [bad webcam from Amazon](https://www.amazon.com/gp/p
 
 ## WHY?  
 I think interactive installations are the most fun to go see and can still maintain a high level of creative control for the artist. I want to experiment with these type of installations and with the isolating an individual audience member. Being projected onto might make it easy to forget that you aren't alone, even with a physical audience. Creating a space that amplifies / represents the anxiety of how many people are watching you and what they might be thinking will make physical/visible something we all feel.
+
+## Process images
+The [video](https://vimeo.com/248395998) does a better job, but here's some of the process and final look of the installation.
+
+### Initial Image mapping: ![](https://github.com/austince/projection/blob/master/process-images/initial-mapping.jpg?raw=true)
+### Working at home: ![](https://github.com/austince/projection/blob/master/process-images/home-test.jpg?raw=true)
+### Final installation: ![](https://github.com/austince/projection/blob/master/process-images/installation.JPG?raw=true)
+
 
 ## INSPIRATION IMAGES  
 
