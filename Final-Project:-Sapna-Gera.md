@@ -1,23 +1,19 @@
-(This project that doesn't have a name yet) is a visual representation of a variation of Perlin Noise that is based on live user interaction through a motion detector. The curves of the field form and flow around the contour of the body, allowing the user to control the motion and direction of the flow. Each user will have a unique experience based on their movements and their energy. 
+CLUSTER is a visual representation of a cluster that is based on live user interaction through a motion detector. The cluster forms and flows around the contour of the body, allowing the user to control the motion and direction of the cluster. 
 
 ## DETAILED DESCRIPTION
 
-I imagine this being displayed on a REALLY BIG screen/wall in a dark room, with a camera set up behind the user filming the performance.
-The flow will change colors, speed, and direction based on the users movements. If the user is still, the flow is calm around the body. If the user moves, the flow reacts and moves based on speed and direction. In the end, I hope to have a video documentation of both the processing sketch and the users experience with it.
-If possible, I would also like to incorporate random moving patterns that fill the form of the figure so it is not just a blank space. I hope to do this using blob detection and tracking.  
+Using blob detection and tracking, the cluster maps the user's figure with its own cluster, and fills the space around them with another. As the user moves through the space, the cluster moves with them and through the background cluster. 
+
+In the end, I hope to have a video documentation of both the processing sketch and the users experience with it.
 
 ## TECHNICAL NEEDS
 
-1. Processing
-2. opencv library ( https://github.com/atduskgreg/opencv-processing )
-3. Video library
-4. Kinect/Camera/Computer camera
+This project was written and output in Processing. I used the video library to capture and show the live webcam, and mostly learnt from Daniel Schiffman's _Nature of Code_ and his youtube channel, Coding Rainbow. 
 
-I will need to learn a little bit about computer vision and how to use the opencv library to detect a body in the camera, as well as track it. I will also need to figure out how to use the Kinect and how to get it to communicate with my Processing sketch. 
 
 ## WHY?
 
-I have always been inspired by the movement and curves of the body, especially in dance. I want to create an interactive space where the user can dance and explore their own curves, or in contrast, watch the flow move around them and meditate. I am interested in user experience design and am excited to see how different people interact with this piece.   
+I have always been inspired by the movement and curves of the body, especially in dance. I wanted to create an interactive space where the user can dance and explore their own curves, or in contrast, watch the cluter move around them and meditate. I am interested in user experience design and am excited to see how different people interact with this piece.   
 
 ## INSPIRATION IMAGES
 
@@ -48,6 +44,15 @@ Using the Kinect as a motion sensor.
 ![](https://i.pinimg.com/564x/e9/2b/bd/e92bbd50daad0d87baaf668f4f7e49e1.jpg)
 
 Some color inspirations
-## ANYTHING ELSE
+## PROCESS
+![](https://i.pinimg.com/564x/0e/ad/5f/0ead5f8d9a723810f00271dbf0344a26.jpg)
+Getting blob detection to work
+![](https://i.pinimg.com/564x/ae/4e/a5/ae4ea5abeddd8e90a79ee60e24842196.jpg)
+![](https://i.pinimg.com/564x/87/ae/e0/87aee06bcde034b0333c4a4250a769c2.jpg)
+Trying to add a flow field into the background(as per my original idea)
 
-Nothing yet! 
+## FINAL DOCUMENTATION
+
+##ANYTHING ELSE
+I see the project becoming much bigger than it is now, and I hope to keep working on it and making improvements.
+Thank you! 
