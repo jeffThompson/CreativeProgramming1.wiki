@@ -58,3 +58,6 @@ One of the least chaotic ones but one of my favorites of all of them. The disemb
 ![](https://i.imgur.com/lH8xbyJ.png)
 
 This one is less focused on the mask but I was just experimenting adding another effect that the movie posters didn't use, split depth. I thought it would add to the over all "fear-factor" of the image. This was one of the first of the screen grabs I took of this project. I feel like the progress in the creation of the images after this one is made really clear. 
+
+
+Side-note: I am just now realizing that in all these images the mask is on the right. This was completely unintentional, as the mask is able to move all over the screen...
