@@ -1,4 +1,4 @@
-**CLUSTER** is a visual representation of a cluster that is based on live user interaction through a motion detector. The cluster forms and flows around the contour of the body, allowing the user to control the motion and direction of the cluster. 
+* **CLUSTER** is a visual representation of a cluster that is based on live user interaction through a motion detector. The cluster forms and flows around the contour of the body, allowing the user to control the motion and direction of the cluster. 
 
 ## DETAILED DESCRIPTION
 
@@ -52,7 +52,13 @@ Getting blob detection to work
 Trying to add a flow field into the background(as per my original idea)
 
 ## FINAL DOCUMENTATION
-adfghj
-##ANYTHING ELSE
+![](https://i.imgur.com/yoUuL7t.png)
+![](https://i.imgur.com/UW7REru.png)
+![](https://i.imgur.com/nNGqDGH.png)
+
+<iframe src="https://player.vimeo.com/video/248413710" width="640" height="383" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
+<p><a href="https://vimeo.com/248413710">Cluster</a> from <a href="https://vimeo.com/user44067684">Sapna G</a> on <a href="https://vimeo.com">Vimeo</a>.</p>
+
+## ANYTHING ELSE
 I see the project becoming much bigger than it is now, and I hope to keep working on it and making improvements.
 Thank you! 
