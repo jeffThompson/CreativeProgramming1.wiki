@@ -35,22 +35,22 @@ This poster is from the 2008 film, "Shutter". This poster was the inspiration fo
 
 **FINAL PRODUCT**
 
-![](https://imgur.com/MRPHZet)
+![](https://i.imgur.com/MRPHZet.png)
 
 For this mask the eyes were rotating around a center point. You can see the circular trail they left. As I mentioned before, chaos played a big role in these designs.
 
-![](https://imgur.com/IO6P6P3)
+![](https://i.imgur.com/IO6P6P3.png)
 
 I like how my face is just visible through the mask. The mask itself was on the DIFFERENCE blending mode while the background was on SUBTRACT, which just made everything that wasn't directly behind the mask black. Also no eyes on this one.
 
-![](https://imgur.com/JNRxPkp)
+![](https://https://i.imgur.com/JNRxPkp.png)
 
 My favorite part of this one is how the horizontal lines from the top of the mask stop at the bridge of the nose and how the color distortion looks like rainbow static streaming from the eyes.
 
-![](https://imgur.com/AiLXa91)
+![](https://i.imgur.com/AiLXa91.png)
 
 One of the least chaotic ones but one of my favorites of all of them. The disembodied mask in the corner adds a really unsettling effect. I also like how one side of the mask covers my face completely and has the red eye while the other side is mostly see through and my unaffected eye is exposed. Something really spooky about the lamp too...
 
-![](https://imgur.com/lH8xbyJ)
+![](https://i.imgur.com/lH8xbyJ.png)
 
 This one is less focused on the mask but I was just experimenting adding another effect that the movie posters didn't use, split depth. I thought it would add to the over all "fear-factor" of the image. This was one of the first of the screen grabs I took of this project. I feel like the progress in the creation of the images after this one is made really clear. 
