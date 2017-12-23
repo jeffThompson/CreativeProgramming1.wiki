@@ -1,36 +1,30 @@
 **BRIEF DESCRIPTION**
 
-I want to 3D print my own sneaker using patterns made in Processing. 
+I want to use my MIDI controller to draw,create, and edit in Processing. 
 
 **DETAILED DESCRIPTION**
 
-Recently, adidas has launched a new campaign called 'FUTURECRAFT' in which they have 3D printed wearable sneakers (http://www.adidas.com/us/futurecraft). I want to create my own 3D printed shoe, (probably not wearable) using different patterns using code. Adidas created their 3D printed sole based on '17 years of Athlete data'. I would want my design to focus on aesthetic over wearability. I potentially want to use recursive patterns with different colors. I would first make the pattern in Processing. I want to create at least 3-5 patterns first and then decide on a final one to sharpen up and convert into a 3D design in SolidWorks. I may use an existing sneaker template or create my own to make the shoe, depending on time and possibility. I assume I will have to make many prototypes and that there will be many trials and errors. 
+Due to complete confusion, I changed my final project last minute. I originally wanted to 3D print a sole for a sneaker. Instead, I decided to explore MIDI in Processing, since I am so familiar with it due to all of my studies in Music and Technology. I used my MPK Mini 2's 8 knobs in order to control different parameters in Processing. I used circles, lines, rectangles, triangles, noise, random circles, and color. I really enjoy consuming geometric art, glitch art, and optical illusions, so I used some images found below as inspiration.
+
+I ran into many roadblocks at first. At first, I ran into a lot of difficulty just getting the input from the MIDI controller. Then I couldn't get the shapes to stay on the canvas and not get deleted as soon as another knob was moved. I also couldn't figure out how to use the keys or pads on my MIDI controller, just the knobs. This project very much became a ton of trial and error. I used many techniques we learned in class in order to get it right, such as PGraphics, colorModes, and randomness.
+
+I created many different outcomes and tried my best to focus on randomness or minimalism. My favorite part of this project was showing others and letting them control the drawings themselves. Below I have featured some drawings from myself and my roommate, Kuni Noubissi. 
 
 **TECHNICAL NEEDS**
 
-- Processing (to make pattern)
-- SolidWorks
-- 3D Printer 
-
-I will need to learn how to 3D Print and how to design things to 3D print. I will potentially have to make many prototypes and print many times. 
+- Processing
+- MPK Mini Controller  
 
 **WHY?**
 
-Ever since I was in high-school I have been fascinated with sneakers and sneaker design. I believe using patterns made by the computer on a shoe will yield some really creative results, as adidas has already shown us. 3D printing is the future of footwear manufacturing and I believe many more companies will attempt to 3D print their own shoes in the future. I want to push the limits and see what programming can really do to affect sneaker design. 
+I have been using MIDI and studying it for almost 4 years now. I believe using something I was comfortable with eased my anxiety about the final project. I also really enjoy drawing using a computer, and I thought it would be extremely easy and fun to use a controller while drawing, just like it is when I use it to make music. 
 
 **INSPIRATION IMAGES**
 
-![](https://mydailymagazine.com/wp-content/uploads/2017/04/adidasfuturecraft-4d_1-1492118016148.jpg)
+![](https://ytimg.googleusercontent.com/vi/WhIqfqPJ_kY/mqdefault.jpg)
 
-Adidas FUTURECRAFT
+![](http://www.ohgizmo.com/wp-content/uploads/2013/11/optical-illusion-wriggling-dots.gif)
 
-![](https://cdn0.vox-cdn.com/uploads/chorus_asset/file/8297859/FUTURECRAFT4D_PRODUCT_DETAIL2.jpg)
+![](https://store-images.s-microsoft.com/image/apps.22714.9007199266246329.072ec24f-896e-45f9-88ef-6ef6452d5127.a803c3d7-ee72-47f8-90e6-35480d367bb7?w=180&h=180&q=60)
 
-3D Printed Adidas FUTURECRAFT sole close up
-
-![](https://tctechcrunch2011.files.wordpress.com/2017/04/abd2db03-409f-4360-8691-79b8e1b9dbf3.jpg?w=680&h=510)
-
-3D Printed Adidas FUTURECRAFT sole without sneaker
-
-
-
+![](http://www.hellocatfood.com/wp-content/uploads/2014/02/superbyte_2014_workshop.gif)
