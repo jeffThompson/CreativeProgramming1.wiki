@@ -33,4 +33,3 @@ I have been using MIDI and studying it for almost 4 years now. I believe using s
 
 **FINAL PRODUCT**
 
-file:///Users/Alex/Desktop/KhanAlex_FinalProject/Screen%20Shot%202017-12-22%20at%2011.36.03%20PM.png
