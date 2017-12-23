@@ -30,3 +30,7 @@ I have been using MIDI and studying it for almost 4 years now. I believe using s
 ![](http://www.hellocatfood.com/wp-content/uploads/2014/02/superbyte_2014_workshop.gif)
 
 ![](https://www.maraid.co.uk/images/blog/2015/11/bruton-24.jpg)
+
+**FINAL PRODUCT**
+
+file:///Users/Alex/Desktop/KhanAlex_FinalProject/Screen%20Shot%202017-12-22%20at%2011.36.03%20PM.png
