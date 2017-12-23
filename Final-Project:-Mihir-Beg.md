@@ -29,8 +29,9 @@ This was not only my first coding class, but my first art class. I learned how P
 <img width="1440" alt="screen shot 2017-12-22 at 4 17 14 pm" src="https://user-images.githubusercontent.com/25471915/34315579-b201f824-e74f-11e7-9baf-062e3905947a.png">
 <img width="1440" alt="screen shot 2017-12-22 at 4 17 21 pm" src="https://user-images.githubusercontent.com/25471915/34315581-b6943b4a-e74f-11e7-9429-d5fbbd727f27.png">
 
+https://www.dropbox.com/s/hh24zvxb2c4pw8o/SteelDrumProcessing.mp4?dl=0
 
-
+https://www.dropbox.com/s/mof4eb2laxeicxe/RapVideoProcessing.mp4?dl=0
 
 # Inspiration 
 https://www.ee.columbia.edu/~dpwe/resources/Processing/LiveSpectrum.png
