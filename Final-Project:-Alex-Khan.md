@@ -4,7 +4,7 @@ I want to use my MIDI controller to draw, create, and edit in Processing.
 
 **DETAILED DESCRIPTION**
 
-Due to complete confusion, I changed my final project last minute. I originally wanted to 3D print a sole for a sneaker. Instead, I decided to explore MIDI in Processing, since I am so familiar with it due to all of my studies in Music and Technology. I used my MPK Mini 2's 8 knobs in order to control different parameters in Processing. I used circles, lines, rectangles, triangles, noise, random circles, and color. I really enjoy consuming geometric art, glitch art, and optical illusions, so I used some images found below as inspiration.
+Due to complete confusion, I changed my final project last minute. I originally wanted to 3D print a sole for a sneaker. Instead, I decided to explore MIDI in Processing, since I am so familiar with it due to all of my studies in Music and Technology. I used my MPK Mini 2's 8 knobs in order to control different parameters in Processing, along with the library MidiBus. I used circles, lines, rectangles, triangles, noise, random circles, and color. I really enjoy consuming geometric art, glitch art, and optical illusions, so I used some images found below as inspiration.
 
 I ran into many roadblocks at first. At first, I ran into a lot of difficulty just getting the input from the MIDI controller. Then I couldn't get the shapes to stay on the canvas and not get deleted as soon as another knob was moved. I also couldn't figure out how to use the keys or pads on my MIDI controller, just the knobs. This project very much became a ton of trial and error. I used many techniques we learned in class in order to get it right, such as PGraphics, colorModes, and randomness.
 
