@@ -28,3 +28,5 @@ I have been using MIDI and studying it for almost 4 years now. I believe using s
 ![](https://store-images.s-microsoft.com/image/apps.22714.9007199266246329.072ec24f-896e-45f9-88ef-6ef6452d5127.a803c3d7-ee72-47f8-90e6-35480d367bb7?w=180&h=180&q=60)
 
 ![](http://www.hellocatfood.com/wp-content/uploads/2014/02/superbyte_2014_workshop.gif)
+
+![](https://www.maraid.co.uk/images/blog/2015/11/bruton-24.jpg)
