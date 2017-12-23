@@ -1,6 +1,6 @@
 **BRIEF DESCRIPTION**
 
-I want to use my MIDI controller to draw,create, and edit in Processing. 
+I want to use my MIDI controller to draw, create, and edit in Processing. 
 
 **DETAILED DESCRIPTION**
 
